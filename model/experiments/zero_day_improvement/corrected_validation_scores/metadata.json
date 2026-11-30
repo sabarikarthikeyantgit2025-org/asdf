@@ -1,0 +1,13 @@
+{
+  "dataset": "cicids2017",
+  "experiment": "DoS Hulk True Zero-Day",
+  "domain": "data/preprocessed/cicids2017/validation",
+  "rows": 376034,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "feature_count": 78,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "threshold_selection_allowed": true,
+  "test_used": false,
+  "training_performed": false
+}

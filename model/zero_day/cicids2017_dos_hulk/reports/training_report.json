@@ -1,0 +1,61 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "dataset": "cicids2017",
+  "held_out_attack": "DoS Hulk",
+  "protocol": "leave_one_attack_class_out",
+  "training_rows_source": 1982499,
+  "held_out_attack_rows": 161854,
+  "eligible_training_rows": 1820645,
+  "training_classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack \ufffd Brute Force",
+    "Web Attack \ufffd Sql Injection",
+    "Web Attack \ufffd XSS"
+  ],
+  "held_out_attack_present_in_training": false,
+  "architecture": {
+    "type": "CNN + Autoencoder",
+    "use_lstm": false
+  },
+  "feature_count": 78,
+  "feature_schema_path": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_schema.json",
+  "normalization": {
+    "source": "DoS-Hulk-excluded training data only",
+    "mean_path": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_mean.npy",
+    "std_path": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_std.npy"
+  },
+  "training": {
+    "batch_size": 2048,
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "reconstruction_weight": 0.05,
+    "gradient_clip": 5.0,
+    "device": "cpu"
+  },
+  "best_validation_benign_reconstruction_mse": 0.6215150630882903,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_rows": 1820645,
+      "train_loss": 2.144451196454787,
+      "train_classification_loss": 2.1126291216813313,
+      "train_reconstruction_loss": 0.6364412865739167,
+      "train_accuracy": 0.8832985013552889,
+      "validation_benign_reconstruction_mse": 0.6215150630882903,
+      "elapsed_seconds": 448.4714870452881
+    }
+  ],
+  "status": "TRAINED_ZERO_DAY_MODEL"
+}

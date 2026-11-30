@@ -1,0 +1,15 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "partition": "test",
+  "threshold_selection_source": "validation_only",
+  "test_rows_scored": 374554,
+  "benign_rows": 339965,
+  "dos_hulk_rows": 34589,
+  "training_performed": false,
+  "checkpoint_modified": false,
+  "thresholds": {
+    "VALIDATION_BEST_BALANCED_ACCURACY": 1.329431,
+    "VALIDATION_F1_CANDIDATE": 2.0,
+    "VALIDATION_BEST_F1": 2.5
+  }
+}

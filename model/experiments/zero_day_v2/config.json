@@ -1,0 +1,65 @@
+{
+  "project": "NeuroShield",
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day v2",
+  "protocol": "leave_one_attack_class_out",
+  "dataset": "cicids2017",
+  "held_out_attack": "DoS Hulk",
+  "data_domain": "preprocessed",
+  "feature_count": 78,
+  "training": {
+    "enabled": false,
+    "status": "DESIGN_ONLY",
+    "epochs": 1,
+    "batch_size": 2048,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "reconstruction_weight": 0.05,
+    "gradient_clip": 5.0,
+    "device": "cpu"
+  },
+  "architecture": {
+    "type": "hybrid_cnn_autoencoder",
+    "cnn_branch": {
+      "enabled": true,
+      "channels": [
+        32,
+        64
+      ],
+      "projection_dim": 64
+    },
+    "autoencoder_branch": {
+      "enabled": true,
+      "hidden_dim": 128,
+      "latent_dim": 64
+    },
+    "lstm_branch": {
+      "enabled": false,
+      "reason": "No reliable temporal grouping available"
+    }
+  },
+  "anomaly_scoring": {
+    "baseline": "mean_reconstruction_mse",
+    "v2_candidate": "feature_balanced_reconstruction",
+    "validation_only_threshold_selection": true,
+    "test_threshold_selection": false
+  },
+  "evaluation": {
+    "primary_metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "accuracy",
+      "fpr",
+      "balanced_accuracy"
+    ],
+    "primary_target": "improve_zero_day_recall_and_f1",
+    "accuracy_target": ">=95_percent_if_achievable",
+    "no_metric_manipulation": true
+  },
+  "integrity": {
+    "baseline_checkpoint_frozen": true,
+    "test_data_for_selection": false,
+    "data_modification": false,
+    "checkpoint_overwrite": false
+  }
+}

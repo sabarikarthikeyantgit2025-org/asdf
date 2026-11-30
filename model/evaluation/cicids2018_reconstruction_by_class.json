@@ -1,0 +1,129 @@
+{
+  "dataset": "cicids2018",
+  "partition": "test",
+  "total_rows": 2433765,
+  "benign_class": "Benign",
+  "classes": [
+    {
+      "class": "Benign",
+      "rows": 2021700,
+      "percentage": 83.06882546178453,
+      "reconstruction_mean": 1.4067735352938748,
+      "reconstruction_std": 1345.4032863654015,
+      "relative_to_benign": 1.0
+    },
+    {
+      "class": "DDOS attack-HOIC",
+      "rows": 103177,
+      "percentage": 4.239398627229827,
+      "reconstruction_mean": 0.117988728486806,
+      "reconstruction_std": 0.1001597129275589,
+      "relative_to_benign": 0.0838718710059883
+    },
+    {
+      "class": "DDoS attacks-LOIC-HTTP",
+      "rows": 86008,
+      "percentage": 3.5339484296963755,
+      "reconstruction_mean": 0.7827445844481303,
+      "reconstruction_std": 22.28821500537313,
+      "relative_to_benign": 0.5564112238467829
+    },
+    {
+      "class": "DoS attacks-Hulk",
+      "rows": 69468,
+      "percentage": 2.8543429624470726,
+      "reconstruction_mean": 0.10691887604857453,
+      "reconstruction_std": 0.18284498034674818,
+      "relative_to_benign": 0.07600290548985852
+    },
+    {
+      "class": "Bot",
+      "rows": 42727,
+      "percentage": 1.7555926722588253,
+      "reconstruction_mean": 0.06409993946430562,
+      "reconstruction_std": 0.29630360856878146,
+      "relative_to_benign": 0.04556521562009279
+    },
+    {
+      "class": "FTP-BruteForce",
+      "rows": 28953,
+      "percentage": 1.1896382764975253,
+      "reconstruction_mean": 0.8155055052962644,
+      "reconstruction_std": 0.4907813032444611,
+      "relative_to_benign": 0.5796992087471318
+    },
+    {
+      "class": "SSH-Bruteforce",
+      "rows": 27957,
+      "percentage": 1.1487140294975071,
+      "reconstruction_mean": 0.23521287069931884,
+      "reconstruction_std": 0.016708002846213692,
+      "relative_to_benign": 0.1672002385587833
+    },
+    {
+      "class": "Infilteration",
+      "rows": 24294,
+      "percentage": 0.9982064825486439,
+      "reconstruction_mean": 1.1265349868764711,
+      "reconstruction_std": 10.268734239684358,
+      "relative_to_benign": 0.8007934174288672
+    },
+    {
+      "class": "DoS attacks-SlowHTTPTest",
+      "rows": 21176,
+      "percentage": 0.8700922233658549,
+      "reconstruction_mean": 0.45381187075065765,
+      "reconstruction_std": 0.16028292695126972,
+      "relative_to_benign": 0.322590565833936
+    },
+    {
+      "class": "DoS attacks-GoldenEye",
+      "rows": 6232,
+      "percentage": 0.25606416395995507,
+      "reconstruction_mean": 0.2220737499881904,
+      "reconstruction_std": 0.2277604022617798,
+      "relative_to_benign": 0.1578603409978133
+    },
+    {
+      "class": "DoS attacks-Slowloris",
+      "rows": 1695,
+      "percentage": 0.06964517938256158,
+      "reconstruction_mean": 6.046728234665584,
+      "reconstruction_std": 6.891198123373448,
+      "relative_to_benign": 4.298295413555973
+    },
+    {
+      "class": "DDOS attack-LOIC-UDP",
+      "rows": 215,
+      "percentage": 0.008834049302212826,
+      "reconstruction_mean": 506.19029591457786,
+      "reconstruction_std": 300.27173969158986,
+      "relative_to_benign": 359.82358440431904
+    },
+    {
+      "class": "Brute Force -Web",
+      "rows": 108,
+      "percentage": 0.004437568951809233,
+      "reconstruction_mean": 2.943216943182051,
+      "reconstruction_std": 4.2732757771024215,
+      "relative_to_benign": 2.0921753710466366
+    },
+    {
+      "class": "Brute Force -XSS",
+      "rows": 40,
+      "percentage": 0.0016435440562256422,
+      "reconstruction_mean": 1.1357506210915744,
+      "reconstruction_std": 0.8953085087766687,
+      "relative_to_benign": 0.8073443184686555
+    },
+    {
+      "class": "SQL Injection",
+      "rows": 15,
+      "percentage": 0.0006163290210846158,
+      "reconstruction_mean": 0.17786560306946436,
+      "reconstruction_std": 0.21579218784457188,
+      "relative_to_benign": 0.12643513586734362
+    }
+  ],
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\cicids2018\\best_model.pt"
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "V4 corrected validation fusion analysis",
+  "dataset": "CICIDS2017",
+  "held_out_attack": "DoS Hulk",
+  "population": "BENIGN + DoS Hulk only",
+  "total_rows": 376034,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "feature_count": 78,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_2epoch\\checkpoints\\best_model.pt",
+  "normalization": "frozen V2 mean/std",
+  "training_performed": false,
+  "test_data_used": false,
+  "datasets_modified": false,
+  "v2_checkpoint_modified": false,
+  "exact_v2_label_alignment": true,
+  "reconstruction_matches_v2": true,
+  "output": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\v4_fusion_analysis\\correct_validation_cnn_signals.npz"
+}

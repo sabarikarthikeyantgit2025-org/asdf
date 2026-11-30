@@ -1,0 +1,19 @@
+{
+  "dataset": "unsw_nb15",
+  "partition": "validation",
+  "total_validation_rows": 26525,
+  "benign_label": "Normal",
+  "benign_validation_rows": 8419,
+  "benign_mean": 1.111905325218736,
+  "benign_std": 2.677254259162751,
+  "benign_min": 0.1371838003396988,
+  "benign_median": 0.4346003830432892,
+  "benign_max": 85.62628936767578,
+  "thresholds": {
+    "p95": 4.508245468139648,
+    "p99": 7.521921730041503,
+    "p995": 11.081166820526079,
+    "p999": 44.15927506256197
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\unsw_nb15\\best_model.pt"
+}

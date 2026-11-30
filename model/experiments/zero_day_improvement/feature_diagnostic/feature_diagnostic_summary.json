@@ -1,0 +1,133 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "partition": "validation",
+  "feature_count": 78,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "training_performed": false,
+  "test_data_used": false,
+  "checkpoint_modified": false,
+  "top_features_by_separation": [
+    {
+      "feature": "Fwd IAT Std",
+      "separation_proxy": 7.1584154844490815,
+      "benign_mean_reconstruction": 0.5930875416242016,
+      "dos_hulk_mean_reconstruction": 27.350366658610895
+    },
+    {
+      "feature": "Idle Min",
+      "separation_proxy": 6.208839419732291,
+      "benign_mean_reconstruction": 0.724473095095498,
+      "dos_hulk_mean_reconstruction": 21.35316903788748
+    },
+    {
+      "feature": "Idle Mean",
+      "separation_proxy": 5.885066283356179,
+      "benign_mean_reconstruction": 0.6856333784483809,
+      "dos_hulk_mean_reconstruction": 19.27972093957234
+    },
+    {
+      "feature": "Idle Max",
+      "separation_proxy": 5.477234589571545,
+      "benign_mean_reconstruction": 0.6316570496470034,
+      "dos_hulk_mean_reconstruction": 16.8034834052936
+    },
+    {
+      "feature": "Fwd IAT Max",
+      "separation_proxy": 5.319242262723192,
+      "benign_mean_reconstruction": 0.6536146955184738,
+      "dos_hulk_mean_reconstruction": 16.00543541309292
+    },
+    {
+      "feature": "Flow IAT Max",
+      "separation_proxy": 5.268755874432405,
+      "benign_mean_reconstruction": 0.6450465391689824,
+      "dos_hulk_mean_reconstruction": 15.713291229239234
+    },
+    {
+      "feature": "FIN Flag Count",
+      "separation_proxy": 4.956456302839445,
+      "benign_mean_reconstruction": 1.0650101624016066,
+      "dos_hulk_mean_reconstruction": 15.199306620885071
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "separation_proxy": 4.901408228573618,
+      "benign_mean_reconstruction": 0.7309454181693177,
+      "dos_hulk_mean_reconstruction": 14.060251297759349
+    },
+    {
+      "feature": "Flow IAT Std",
+      "separation_proxy": 3.548572399013609,
+      "benign_mean_reconstruction": 0.769857877268805,
+      "dos_hulk_mean_reconstruction": 8.345681593055296
+    },
+    {
+      "feature": "Bwd IAT Max",
+      "separation_proxy": 3.3618877505276488,
+      "benign_mean_reconstruction": 0.8417168013530043,
+      "dos_hulk_mean_reconstruction": 7.8502528521906525
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "separation_proxy": 2.780681660004535,
+      "benign_mean_reconstruction": 0.21354168136361945,
+      "dos_hulk_mean_reconstruction": 4.467756699538114
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "separation_proxy": 2.7328029978583093,
+      "benign_mean_reconstruction": 0.1902579493718796,
+      "dos_hulk_mean_reconstruction": 4.272434897977701
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "separation_proxy": 2.6239038642041845,
+      "benign_mean_reconstruction": 0.24343841517336545,
+      "dos_hulk_mean_reconstruction": 4.118404918718022
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "separation_proxy": 2.503141322263562,
+      "benign_mean_reconstruction": 0.21961217616486023,
+      "dos_hulk_mean_reconstruction": 3.7430103347165855
+    },
+    {
+      "feature": "Max Packet Length",
+      "separation_proxy": 2.3328335520895522,
+      "benign_mean_reconstruction": 0.2195928488097162,
+      "dos_hulk_mean_reconstruction": 3.3254248318078714
+    },
+    {
+      "feature": "Packet Length Mean",
+      "separation_proxy": 2.258934969103985,
+      "benign_mean_reconstruction": 0.18612586866580064,
+      "dos_hulk_mean_reconstruction": 3.0671771519589623
+    },
+    {
+      "feature": "Average Packet Size",
+      "separation_proxy": 2.2147106363340883,
+      "benign_mean_reconstruction": 0.20558053921374383,
+      "dos_hulk_mean_reconstruction": 3.0167501262870786
+    },
+    {
+      "feature": "Packet Length Std",
+      "separation_proxy": 2.1450674006498907,
+      "benign_mean_reconstruction": 0.19122184149889426,
+      "dos_hulk_mean_reconstruction": 2.825843986843901
+    },
+    {
+      "feature": "Packet Length Variance",
+      "separation_proxy": 1.7095855193706249,
+      "benign_mean_reconstruction": 0.235370772962971,
+      "dos_hulk_mean_reconstruction": 2.0713892039211714
+    },
+    {
+      "feature": "Idle Std",
+      "separation_proxy": 1.6709946284003308,
+      "benign_mean_reconstruction": 0.45693803396983773,
+      "dos_hulk_mean_reconstruction": 2.4828321735706766
+    }
+  ]
+}

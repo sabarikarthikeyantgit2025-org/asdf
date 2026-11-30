@@ -1,0 +1,34 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "dataset": "cicids2017",
+  "held_out_attack": "DoS Hulk",
+  "threshold_source": "BENIGN validation rows only",
+  "validation_total_rows_scanned": 424893,
+  "validation_benign_rows": 341404,
+  "do_not_use_for_threshold": [
+    "DoS Hulk validation",
+    "DoS Hulk test",
+    "BENIGN test"
+  ],
+  "reconstruction_error": {
+    "count": 341404,
+    "mean": 0.6215150356292725,
+    "std": 26.374435424804688,
+    "min": 0.002260108245536685,
+    "max": 8602.896484375
+  },
+  "thresholds": {
+    "p90": 0.6869716644287109,
+    "p95": 1.6460875272750854,
+    "p99": 8.393747329711914,
+    "p995": 10.47014331817627,
+    "p999": 19.7698917388916
+  },
+  "recommended_primary_threshold": {
+    "name": "P99",
+    "value": 8.393747329711914,
+    "interpretation": "Flag reconstruction errors above this BENIGN-only validation percentile as anomalous."
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "status": "THRESHOLD_CALCULATED_WITH_BENIGN_VALIDATION_ONLY"
+}

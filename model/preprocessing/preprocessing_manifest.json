@@ -1,0 +1,52 @@
+﻿{
+    "project":  "NeuroShield",
+    "preprocessing_version":  "1.0",
+    "generated_at":  "2026-11-06T09:29:55.1430639+05:30",
+    "random_seed":  42,
+    "training_enabled":  false,
+    "training_authorized":  false,
+    "source_data_policy":  "READ ONLY",
+    "preprocessing_fit_policy":  {
+                                     "fit_only_on_training_partition":  true,
+                                     "do_not_fit_on_validation":  true,
+                                     "do_not_fit_on_test":  true,
+                                     "transform_validation_using_training_fit":  true,
+                                     "transform_test_using_training_fit":  true
+                                 },
+    "scaling":  {
+                    "method":  "RobustScaler",
+                    "fit_scope":  "training_partition_only"
+                },
+    "feature_order_policy":  {
+                                 "fixed_order":  true,
+                                 "target_excluded":  true,
+                                 "dataset_specific":  true
+                             },
+    "value_handling":  {
+                           "missing_values":  "deterministic dataset-specific policy",
+                           "infinite_values":  "deterministic replacement before scaling"
+                       },
+    "categorical_handling":  {
+                                 "CICIDS2017":  "none",
+                                 "CICIDS2018":  "Protocol categorical representation",
+                                 "CICIoT2023":  "none",
+                                 "UNSW_NB15":  "proto embedding/index; service one-hot; state one-hot"
+                             },
+    "optional_features":  {
+                              "CICIDS2018":  [
+                                                 "Dst Port",
+                                                 "Src Port"
+                                             ],
+                              "Src_Port_optional":  true
+                          },
+    "artifacts":  [
+                      "cicids2017_scaler.joblib",
+                      "cicids2018_scaler.joblib",
+                      "ciciot2023_scaler.joblib",
+                      "unsw_nb15_scaler.joblib"
+                  ],
+    "note":  "Metadata-only preprocessing contract manifest. Existing implementation-stage scaler artifacts are not final training-fit scalers.",
+    "target_selection":  {
+                             "unsw_nb15":  "attack_cat"
+                         }
+}

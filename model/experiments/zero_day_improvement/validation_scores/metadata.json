@@ -1,0 +1,18 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "source": "existing zero-day checkpoint",
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "partition": "validation",
+  "classes": [
+    "BENIGN",
+    "DoS Hulk"
+  ],
+  "rows": 376034,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "feature_count": 78,
+  "checkpoint_num_classes": 14,
+  "batch_size": 4096,
+  "training_performed": false,
+  "test_partition_used": false
+}

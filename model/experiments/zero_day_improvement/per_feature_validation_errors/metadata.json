@@ -1,0 +1,19 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "partition": "validation",
+  "feature_count": 78,
+  "rows": 424893,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "batch_size": 2048,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "normalization_mean": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_mean.npy",
+  "normalization_std": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_std.npy",
+  "feature_schema": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_schema.json",
+  "feature_schema_source": "baseline_checkpoint_feature_order",
+  "error_definition": "per-feature squared reconstruction error",
+  "training_performed": false,
+  "test_data_used": false,
+  "checkpoint_modified": false,
+  "dataset_modified": false
+}

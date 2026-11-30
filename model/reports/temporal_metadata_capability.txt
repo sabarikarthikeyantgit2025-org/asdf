@@ -1,0 +1,28 @@
+
+DATASET: CICIDS2017
+Parquet files: 8
+Timestamp common to every file: []
+Flow identifiers common to every file: []
+Ports common to every file: []
+Protocol common to every file: []
+
+DATASET: CICIDS2018
+Parquet files: 10
+Timestamp common to every file: ['Timestamp']
+Flow identifiers common to every file: []
+Ports common to every file: ['Dst Port']
+Protocol common to every file: ['Protocol']
+
+DATASET: CICIoT2023
+Parquet files: 169
+Timestamp common to every file: []
+Flow identifiers common to every file: []
+Ports common to every file: []
+Protocol common to every file: ['Protocol Type']
+
+DATASET: UNSW-NB15
+Parquet files: 2
+Timestamp common to every file: []
+Flow identifiers common to every file: []
+Ports common to every file: ['ct_dst_sport_ltm', 'ct_src_dport_ltm']
+Protocol common to every file: ['proto']

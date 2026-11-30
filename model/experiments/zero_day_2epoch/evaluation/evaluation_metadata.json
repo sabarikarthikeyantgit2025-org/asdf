@@ -1,0 +1,18 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "model": "CNN + Autoencoder",
+  "epochs": 2,
+  "held_out_attack": "DoS Hulk",
+  "feature_count": 78,
+  "threshold_selection": "validation_only",
+  "selected_threshold": 3.0,
+  "validation_total_selected": 376034,
+  "validation_benign": 341404,
+  "validation_dos_hulk": 34630,
+  "test_total_selected": 374554,
+  "test_benign": 339965,
+  "test_dos_hulk": 34589,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_2epoch\\checkpoints\\best_model.pt",
+  "test_data_modified": false,
+  "v1_checkpoint_modified": false
+}

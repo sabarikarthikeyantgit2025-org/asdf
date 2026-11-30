@@ -1,0 +1,47 @@
+{
+  "version": "V6",
+  "architecture": "MLP Classifier without Autoencoder",
+  "dataset": "CICIDS2017",
+  "evaluation_type": "TRUE_ZERO_DAY",
+  "held_out_attack": "DoS Hulk",
+  "threshold_source": "validation_only",
+  "threshold": 0.98,
+  "validation": {
+    "threshold": 0.98,
+    "accuracy": 0.9462016732529506,
+    "precision": 0.8465203580710366,
+    "recall": 0.5079122148426221,
+    "f1": 0.6348902685532775,
+    "fpr": 0.00934083959180326,
+    "specificity": 0.9906591604081968,
+    "balanced_accuracy": 0.7492856876254095,
+    "tn": 338215,
+    "fp": 3189,
+    "fn": 17041,
+    "tp": 17589
+  },
+  "test": {
+    "total": 374554,
+    "benign": 339965,
+    "dos_hulk": 34589,
+    "accuracy": 0.9465604425530098,
+    "precision": 0.8495227131002062,
+    "recall": 0.5120124895197895,
+    "f1": 0.6389349880943791,
+    "fpr": 0.009227420469754239,
+    "specificity": 0.9907725795302458,
+    "balanced_accuracy": 0.7513925345250176,
+    "tn": 336828,
+    "fp": 3137,
+    "fn": 16879,
+    "tp": 17710
+  },
+  "safety": {
+    "training_performed": false,
+    "test_used_for_threshold_selection": false,
+    "dataset_modified": false,
+    "checkpoint_modified": false,
+    "previous_versions_modified": false,
+    "version_deleted": false
+  }
+}

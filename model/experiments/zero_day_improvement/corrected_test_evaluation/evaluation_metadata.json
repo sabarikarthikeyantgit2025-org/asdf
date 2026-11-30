@@ -1,0 +1,13 @@
+{
+  "dataset": "cicids2017",
+  "experiment": "DoS Hulk True Zero-Day",
+  "test_rows": 423351,
+  "benign_rows": 339965,
+  "dos_hulk_rows": 34589,
+  "original_threshold": 8.393747329711914,
+  "validation_selected_threshold": 2.25,
+  "threshold_selected_using_test": false,
+  "training_performed": false,
+  "checkpoint_modified": false,
+  "data_modified": false
+}

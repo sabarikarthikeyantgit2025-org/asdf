@@ -1,0 +1,184 @@
+﻿{
+    "project":  "NeuroShield",
+    "pipeline_version":  "1.0",
+    "training_enabled":  false,
+    "training_authorized":  false,
+    "random_seed":  42,
+    "execution":  {
+                      "device":  "cpu",
+                      "full_dataset_loading":  false,
+                      "streaming_required":  true,
+                      "in_memory_full_dataset_forbidden":  true,
+                      "maximum_rows_loaded_at_once":  50000,
+                      "shuffle_buffering":  false,
+                      "deterministic_processing":  true
+                  },
+    "source_data_policy":  {
+                               "source_type":  "validated_processed_parquet",
+                               "read_only":  true,
+                               "modify_source_files":  false,
+                               "create_training_samples_before_authorization":  false
+                           },
+    "preprocessing_policy":  {
+                                 "configuration":  "model/config/preprocessing_config.json",
+                                 "feature_orders":  "model/config/feature_orders",
+                                 "artifacts":  "model/preprocessing/artifacts",
+                                 "fit_statistics_only_on_training_partition":  true,
+                                 "validation_uses_training_fitted_artifacts":  true,
+                                 "test_uses_training_fitted_artifacts":  true,
+                                 "target_columns_excluded_from_features":  true,
+                                 "feature_order_fixed":  true,
+                                 "random_seed":  42
+                             },
+    "data_split":  {
+                       "strategy":  "dataset_specific_deterministic_split",
+                       "random_seed":  42,
+                       "cicids2017":  {
+                                          "type":  "row_level_deterministic",
+                                          "train_fraction":  0.70,
+                                          "validation_fraction":  0.15,
+                                          "test_fraction":  0.15,
+                                          "grouping":  null,
+                                          "temporal_split":  false
+                                      },
+                       "cicids2018":  {
+                                          "type":  "row_level_deterministic",
+                                          "train_fraction":  0.70,
+                                          "validation_fraction":  0.15,
+                                          "test_fraction":  0.15,
+                                          "grouping":  null,
+                                          "temporal_split":  false
+                                      },
+                       "ciciot2023":  {
+                                          "type":  "row_level_deterministic",
+                                          "train_fraction":  0.70,
+                                          "validation_fraction":  0.15,
+                                          "test_fraction":  0.15,
+                                          "grouping":  null,
+                                          "temporal_split":  false
+                                      },
+                       "unsw_nb15":  {
+                                         "type":  "provided_train_test",
+                                         "train_source":  "UNSW_NB15_training-set.parquet",
+                                         "test_source":  "UNSW_NB15_testing-set.parquet",
+                                         "validation_fraction_from_training":  0.15,
+                                         "random_seed":  42
+                                     }
+                   },
+    "datasets":  {
+                     "cicids2017":  {
+                                        "input_features":  78,
+                                        "target_column":  "Label",
+                                        "num_classes":  15,
+                                        "batch_size":  256,
+                                        "num_workers":  0,
+                                        "model":  "HybridNeuroShieldModel",
+                                        "lstm_enabled":  false
+                                    },
+                     "cicids2018":  {
+                                        "input_features":  79,
+                                        "target_column":  "Label",
+                                        "num_classes":  15,
+                                        "batch_size":  256,
+                                        "num_workers":  0,
+                                        "model":  "HybridNeuroShieldModel",
+                                        "lstm_enabled":  false,
+                                        "timestamp_used_for_sequence_generation":  false
+                                    },
+                     "ciciot2023":  {
+                                        "input_features":  46,
+                                        "target_column":  "label",
+                                        "num_classes":  34,
+                                        "batch_size":  256,
+                                        "num_workers":  0,
+                                        "model":  "HybridNeuroShieldModel",
+                                        "lstm_enabled":  false
+                                    },
+                     "unsw_nb15":  {
+                                       "input_features":  34,
+                                       "target_candidates":  [
+                                                                 "label",
+                                                                 "attack_cat"
+                                                             ],
+                                       "target_selection_required":  false,
+                                       "selected_target":  "attack_cat",
+                                       "batch_size":  256,
+                                       "num_workers":  0,
+                                       "model":  "HybridNeuroShieldModel",
+                                       "lstm_enabled":  false
+                                   }
+                 },
+    "batching":  {
+                     "method":  "streaming_parquet_batches",
+                     "parquet_batch_rows":  50000,
+                     "model_batch_size":  256,
+                     "drop_last":  false,
+                     "full_dataset_to_tensor_forbidden":  true
+                 },
+    "loss":  {
+                 "classification":  {
+                                        "type":  "CrossEntropyLoss",
+                                        "enabled":  true
+                                    },
+                 "autoencoder":  {
+                                     "type":  "MSELoss",
+                                     "enabled":  true
+                                 },
+                 "combined":  {
+                                  "classification_weight":  1.0,
+                                  "reconstruction_weight":  0.25,
+                                  "formula":  "classification_weight * classification_loss + reconstruction_weight * reconstruction_loss"
+                              },
+                 "lstm":  {
+                              "enabled":  false,
+                              "loss_contribution":  0.0,
+                              "requires_verified_temporal_grouping":  true
+                          }
+             },
+    "optimization":  {
+                         "optimizer":  "AdamW",
+                         "learning_rate":  0.001,
+                         "weight_decay":  0.0001,
+                         "gradient_clipping":  1.0
+                     },
+    "training_control":  {
+                             "maximum_epochs":  50,
+                             "early_stopping":  true,
+                             "early_stopping_metric":  "validation_loss",
+                             "early_stopping_patience":  5,
+                             "save_best_checkpoint_only":  true,
+                             "checkpoint_directory":  "model/saved_models"
+                         },
+    "evaluation":  {
+                       "required_metrics":  [
+                                                "accuracy",
+                                                "balanced_accuracy",
+                                                "precision_macro",
+                                                "recall_macro",
+                                                "f1_macro",
+                                                "f1_weighted",
+                                                "confusion_matrix"
+                                            ],
+                       "test_evaluation_after_training":  true,
+                       "test_data_used_for_model_selection":  false
+                   },
+    "reproducibility":  {
+                            "random_seed":  42,
+                            "python_random_seed":  42,
+                            "numpy_random_seed":  42,
+                            "torch_random_seed":  42,
+                            "deterministic_algorithms":  true
+                        },
+    "zero_day_policy":  {
+                            "synthetic_zero_day_samples":  false,
+                            "artificial_temporal_sequences":  false,
+                            "test_set_leakage":  false,
+                            "unknown_attack_evaluation_reserved_for_later_experiment_design":  true
+                        },
+    "authorization":  {
+                          "current_status":  "DESIGN_ONLY",
+                          "training_start_requires_explicit_user_approval":  true,
+                          "training_enabled_must_be_true_before_execution":  true,
+                          "target_selection_must_be_complete_before_execution":  true
+                      }
+}

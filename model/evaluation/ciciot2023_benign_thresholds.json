@@ -1,0 +1,19 @@
+{
+  "dataset": "ciciot2023",
+  "partition": "validation",
+  "total_validation_rows": 7004987,
+  "benign_label": "BenignTraffic",
+  "benign_validation_rows": 164133,
+  "benign_mean": 0.4556884080677769,
+  "benign_std": 2.1510416659189375,
+  "benign_min": 0.026000089943408966,
+  "benign_median": 0.2623595595359802,
+  "benign_max": 602.7730712890625,
+  "thresholds": {
+    "p95": 1.1388277769088746,
+    "p99": 3.2617907142639155,
+    "p995": 4.8915651893615575,
+    "p999": 15.630174301148386
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\ciciot2023\\best_model.pt"
+}

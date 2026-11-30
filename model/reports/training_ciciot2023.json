@@ -1,0 +1,70 @@
+{
+  "dataset": "ciciot2023",
+  "status": "completed",
+  "architecture": "CNN + Autoencoder",
+  "lstm_enabled": false,
+  "feature_count": 46,
+  "target": "label",
+  "classes": [
+    "Backdoor_Malware",
+    "BenignTraffic",
+    "BrowserHijacking",
+    "CommandInjection",
+    "DDoS-ACK_Fragmentation",
+    "DDoS-HTTP_Flood",
+    "DDoS-ICMP_Flood",
+    "DDoS-ICMP_Fragmentation",
+    "DDoS-PSHACK_Flood",
+    "DDoS-RSTFINFlood",
+    "DDoS-SYN_Flood",
+    "DDoS-SlowLoris",
+    "DDoS-SynonymousIP_Flood",
+    "DDoS-TCP_Flood",
+    "DDoS-UDP_Flood",
+    "DDoS-UDP_Fragmentation",
+    "DNS_Spoofing",
+    "DictionaryBruteForce",
+    "DoS-HTTP_Flood",
+    "DoS-SYN_Flood",
+    "DoS-TCP_Flood",
+    "DoS-UDP_Flood",
+    "MITM-ArpSpoofing",
+    "Mirai-greeth_flood",
+    "Mirai-greip_flood",
+    "Mirai-udpplain",
+    "Recon-HostDiscovery",
+    "Recon-OSScan",
+    "Recon-PingSweep",
+    "Recon-PortScan",
+    "SqlInjection",
+    "Uploading_Attack",
+    "VulnerabilityScan",
+    "XSS"
+  ],
+  "best_epoch": 1,
+  "best_validation_f1": 0.6783625864816897,
+  "history": [
+    {
+      "epoch": 1,
+      "train_rows": 32678711,
+      "train_loss": 0.9399751933501136,
+      "train_accuracy": 0.8601863151823828,
+      "validation": {
+        "rows": 7004987,
+        "loss": 0.6445297820280981,
+        "accuracy": 0.7057604817824786,
+        "weighted_precision": 0.7304016064586133,
+        "weighted_recall": 0.7057604817824786,
+        "weighted_f1": 0.6783625864816897
+      }
+    }
+  ],
+  "test": {
+    "rows": 7002881,
+    "loss": 0.645955294805616,
+    "accuracy": 0.705181338937503,
+    "weighted_precision": 0.7296607752692176,
+    "weighted_recall": 0.705181338937503,
+    "weighted_f1": 0.6776933633480233
+  }
+}

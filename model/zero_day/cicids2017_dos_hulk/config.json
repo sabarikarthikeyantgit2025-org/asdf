@@ -1,0 +1,17 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "dataset": "cicids2017",
+  "held_out_attack": "DoS Hulk",
+  "protocol": "leave_one_attack_class_out",
+  "training_attack_classes": "All available attack classes except DoS Hulk",
+  "training_benign": true,
+  "validation_for_threshold": "BENIGN only",
+  "test_classes": [
+    "BENIGN",
+    "DoS Hulk"
+  ],
+  "baseline_checkpoint_preserved": true,
+  "baseline_data_preserved": true,
+  "training_started": true,
+  "status": "TRAINED_ZERO_DAY_MODEL"
+}

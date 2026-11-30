@@ -1,0 +1,500 @@
+﻿{
+    "project":  "NeuroShield",
+    "registry_version":  "1.0",
+    "last_updated":  "2026-11-21T21:37:28.1639081+05:30",
+    "rules":  {
+                  "delete_completed_versions":  false,
+                  "preserve_all_versions":  true,
+                  "preserve_historical_results":  true,
+                  "preserve_validation_test_separation":  true,
+                  "no_test_threshold_tuning":  true
+              },
+    "experiments":  [
+                        {
+                            "version":  "V1",
+                            "experiment_id":  "cicids2017_dos_hulk_zero_day_v1",
+                            "model_name":  "CNN + Autoencoder",
+                            "algorithm":  "Hybrid Deep Learning",
+                            "architecture":  "CNN + Autoencoder + Fusion Classifier",
+                            "status":  "HISTORICAL_BASELINE",
+                            "dataset":  "CICIDS2017",
+                            "dataset_version":  "Processed/validated project dataset",
+                            "training_source":  "data/splits/cicids2017/train",
+                            "validation_source":  "data/splits/cicids2017/val",
+                            "test_source":  "data/splits/cicids2017/test",
+                            "external_unseen_source":  null,
+                            "feature_count":  78,
+                            "feature_names":  [
+
+                                              ],
+                            "class_count":  14,
+                            "class_names":  [
+
+                                            ],
+                            "development_attack":  "DoS Hulk",
+                            "zero_day_attack":  "DoS Hulk",
+                            "zero_day_excluded_from_training":  true,
+                            "known_attacks":  [
+
+                                              ],
+                            "unseen_attacks":  [
+                                                   "DoS Hulk"
+                                               ],
+                            "training_config":  {
+                                                    "batch_size":  2048,
+                                                    "epochs":  1
+                                                },
+                            "hyperparameters":  {
+                                                    "gradient_clip":  5,
+                                                    "learning_rate":  0.001,
+                                                    "weight_decay":  0.0001
+                                                },
+                            "loss_config":  {
+                                                "classification":  "CrossEntropyLoss",
+                                                "reconstruction":  "MSE",
+                                                "reconstruction_weight":  0.05
+                                            },
+                            "optimizer_config":  {
+                                                     "optimizer":  "AdamW"
+                                                 },
+                            "checkpoint":  {
+                                               "original_status":  "V1 checkpoint preserved",
+                                               "preserved":  true
+                                           },
+                            "training_metrics":  {
+                                                     "train_accuracy":  0.883299
+                                                 },
+                            "validation_metrics":  {
+                                                       "benign_reconstruction_mse":  0.621515,
+                                                       "threshold":  2.25
+                                                   },
+                            "test_metrics":  {
+                                                 "TN":  371359,
+                                                 "TP":  20752,
+                                                 "FN":  13837,
+                                                 "precision":  0.543887,
+                                                 "specificity":  0.955235,
+                                                 "f1":  0.570549,
+                                                 "recall":  0.59996,
+                                                 "false_positive_rate":  0.044765,
+                                                 "balanced_accuracy":  0.777597,
+                                                 "accuracy":  0.926208,
+                                                 "FP":  17403
+                                             },
+                            "external_unseen_metrics":  {
+
+                                                        },
+                            "anomaly_metrics":  {
+                                                    "detection_method":  "Autoencoder reconstruction error"
+                                                },
+                            "risk_config":  {
+
+                                            },
+                            "attack_results":  [
+
+                                               ],
+                            "confusion_matrix":  {
+
+                                                 },
+                            "training_time":  "448.5 seconds",
+                            "random_seed":  42,
+                            "threshold":  2.25,
+                            "selection_reason":  "Historical zero-day baseline",
+                            "limitations":  [
+                                                "Lower precision/recall than V2"
+                                            ],
+                            "notes":  "Verified historical V1 result. Preserve permanently.",
+                            "created_at":  "2026-11-21"
+                        },
+                        {
+                            "version":  "V2",
+                            "experiment_id":  "cicids2017_dos_hulk_zero_day_v2",
+                            "model_name":  "CNN + Autoencoder",
+                            "algorithm":  "Hybrid Deep Learning",
+                            "architecture":  "CNN + Autoencoder + Fusion Classifier",
+                            "status":  "BEST_CURRENT_ZERO_DAY_MODEL",
+                            "dataset":  "CICIDS2017",
+                            "dataset_version":  "Processed/validated project dataset",
+                            "training_source":  "data/splits/cicids2017/train",
+                            "validation_source":  "data/splits/cicids2017/val",
+                            "test_source":  "data/splits/cicids2017/test",
+                            "external_unseen_source":  null,
+                            "feature_count":  78,
+                            "feature_names":  [
+
+                                              ],
+                            "class_count":  14,
+                            "class_names":  [
+
+                                            ],
+                            "development_attack":  "DoS Hulk",
+                            "zero_day_attack":  "DoS Hulk",
+                            "zero_day_excluded_from_training":  true,
+                            "known_attacks":  [
+
+                                              ],
+                            "unseen_attacks":  [
+                                                   "DoS Hulk"
+                                               ],
+                            "training_config":  {
+                                                    "batch_size":  2048,
+                                                    "epochs":  2
+                                                },
+                            "hyperparameters":  {
+                                                    "gradient_clip":  5,
+                                                    "learning_rate":  0.001,
+                                                    "weight_decay":  0.0001
+                                                },
+                            "loss_config":  {
+                                                "classification":  "CrossEntropyLoss",
+                                                "reconstruction":  "MSE",
+                                                "reconstruction_weight":  0.05
+                                            },
+                            "optimizer_config":  {
+                                                     "optimizer":  "AdamW"
+                                                 },
+                            "checkpoint":  {
+                                               "original_status":  "V2 checkpoint preserved",
+                                               "preserved":  true
+                                           },
+                            "training_metrics":  {
+                                                     "epoch_2_accuracy":  0.893762,
+                                                     "epoch_1_accuracy":  0.879119
+                                                 },
+                            "validation_metrics":  {
+                                                       "benign_reconstruction_mse":  0.457485,
+                                                       "accuracy":  0.944614,
+                                                       "f1":  0.662584,
+                                                       "false_positive_rate":  0.019467,
+                                                       "balanced_accuracy":  0.785516,
+                                                       "threshold":  3,
+                                                       "recall":  0.5905,
+                                                       "precision":  0.754715
+                                                   },
+                            "test_metrics":  {
+                                                 "TN":  333271,
+                                                 "TP":  20480,
+                                                 "FN":  14109,
+                                                 "precision":  0.753662,
+                                                 "specificity":  0.98031,
+                                                 "f1":  0.66318,
+                                                 "recall":  0.592096,
+                                                 "false_positive_rate":  0.01969,
+                                                 "balanced_accuracy":  0.786203,
+                                                 "accuracy":  0.944459,
+                                                 "FP":  6694
+                                             },
+                            "external_unseen_metrics":  {
+
+                                                        },
+                            "anomaly_metrics":  {
+                                                    "validation_P90":  1.1005,
+                                                    "validation_P99":  6.552588,
+                                                    "detection_method":  "Autoencoder reconstruction error",
+                                                    "validation_P95":  3.929834,
+                                                    "validation_P50":  0.07092
+                                                },
+                            "risk_config":  {
+
+                                            },
+                            "attack_results":  [
+
+                                               ],
+                            "confusion_matrix":  {
+
+                                                 },
+                            "training_time":  "Epoch 1: 500.4 seconds; Epoch 2: 565.2 seconds",
+                            "random_seed":  42,
+                            "threshold":  3,
+                            "selection_reason":  "Current best zero-day test performance",
+                            "limitations":  [
+                                                "Does not achieve 80% recall target"
+                                            ],
+                            "notes":  "Current best verified zero-day model. Preserve permanently.",
+                            "created_at":  "2026-11-21"
+                        },
+                        {
+                            "version":  "V3",
+                            "experiment_id":  "cicids2017_dos_hulk_attention_v3",
+                            "model_name":  "CNN + Multi-Head Self-Attention + Autoencoder",
+                            "algorithm":  "Hybrid Deep Learning with Attention",
+                            "architecture":  "CNN + Multi-Head Self-Attention + Autoencoder",
+                            "status":  "REJECTED_HISTORICAL",
+                            "dataset":  "CICIDS2017",
+                            "dataset_version":  "Processed/validated project dataset",
+                            "training_source":  "data/splits/cicids2017/train",
+                            "validation_source":  "data/splits/cicids2017/val",
+                            "test_source":  "data/splits/cicids2017/test",
+                            "external_unseen_source":  null,
+                            "feature_count":  78,
+                            "feature_names":  [
+
+                                              ],
+                            "class_count":  null,
+                            "class_names":  [
+
+                                            ],
+                            "development_attack":  "DoS Hulk",
+                            "zero_day_attack":  "DoS Hulk",
+                            "zero_day_excluded_from_training":  true,
+                            "known_attacks":  [
+
+                                              ],
+                            "unseen_attacks":  [
+                                                   "DoS Hulk"
+                                               ],
+                            "training_config":  {
+                                                    "epochs":  2
+                                                },
+                            "hyperparameters":  {
+
+                                                },
+                            "loss_config":  {
+
+                                            },
+                            "optimizer_config":  {
+
+                                                 },
+                            "checkpoint":  {
+                                               "status":  "Original V3 experiment directory deleted before permanent registry requirement",
+                                               "preserved":  false
+                                           },
+                            "training_metrics":  {
+
+                                                 },
+                            "validation_metrics":  {
+
+                                                   },
+                            "test_metrics":  {
+                                                 "TN":  370015,
+                                                 "TP":  20773,
+                                                 "FN":  13816,
+                                                 "precision":  0.525633,
+                                                 "specificity":  0.951778,
+                                                 "f1":  0.560607,
+                                                 "recall":  0.600567,
+                                                 "false_positive_rate":  0.048222,
+                                                 "balanced_accuracy":  0.776172,
+                                                 "accuracy":  0.923083,
+                                                 "FP":  18747
+                                             },
+                            "external_unseen_metrics":  {
+
+                                                        },
+                            "anomaly_metrics":  {
+
+                                                },
+                            "risk_config":  {
+
+                                            },
+                            "attack_results":  [
+
+                                               ],
+                            "confusion_matrix":  {
+
+                                                 },
+                            "training_time":  null,
+                            "random_seed":  42,
+                            "threshold":  null,
+                            "selection_reason":  "Did not outperform V2",
+                            "limitations":  [
+                                                "Historical metrics preserved; original V3 checkpoint is no longer present"
+                                            ],
+                            "notes":  "Historical experiment record only. Do not claim checkpoint is preserved.",
+                            "created_at":  "2026-11-21"
+                        },
+                        {
+                            "version":  "V4",
+                            "experiment_id":  "cicids2017_dos_hulk_fusion_v4",
+                            "model_name":  "CNN + Autoencoder Fusion",
+                            "algorithm":  "Hybrid Deep Learning + Decision Fusion",
+                            "architecture":  "CNN + Autoencoder + CNN probability/reconstruction fusion",
+                            "status":  "VALIDATION_EXPERIMENT",
+                            "dataset":  "CICIDS2017",
+                            "dataset_version":  "Processed/validated project dataset",
+                            "training_source":  null,
+                            "validation_source":  "CICIDS2017 validation BENIGN + DoS Hulk",
+                            "test_source":  "Not used for fusion selection",
+                            "external_unseen_source":  null,
+                            "feature_count":  78,
+                            "feature_names":  [
+
+                                              ],
+                            "class_count":  null,
+                            "class_names":  [
+
+                                            ],
+                            "development_attack":  "DoS Hulk",
+                            "zero_day_attack":  "DoS Hulk",
+                            "zero_day_excluded_from_training":  true,
+                            "known_attacks":  [
+
+                                              ],
+                            "unseen_attacks":  [
+                                                   "DoS Hulk"
+                                               ],
+                            "training_config":  {
+                                                    "training_performed":  false
+                                                },
+                            "hyperparameters":  {
+                                                    "CNN_threshold":  0.99,
+                                                    "fusion":  "AND_BENIGN_PROB",
+                                                    "reconstruction_threshold":  3
+                                                },
+                            "loss_config":  {
+
+                                            },
+                            "optimizer_config":  {
+
+                                                 },
+                            "checkpoint":  {
+                                               "source":  "V2 checkpoint",
+                                               "preserved":  true
+                                           },
+                            "training_metrics":  {
+
+                                                 },
+                            "validation_metrics":  {
+                                                       "TN":  335723,
+                                                       "TP":  20447,
+                                                       "FN":  14183,
+                                                       "precision":  0.78257,
+                                                       "specificity":  0.98336,
+                                                       "f1":  0.673064,
+                                                       "recall":  0.590442,
+                                                       "false_positive_rate":  0.01664,
+                                                       "balanced_accuracy":  0.786901,
+                                                       "accuracy":  0.947175,
+                                                       "FP":  5681
+                                                   },
+                            "test_metrics":  {
+                                                 "status":  "NOT_EVALUATED_FOR_FUSION_SELECTION"
+                                             },
+                            "external_unseen_metrics":  {
+
+                                                        },
+                            "anomaly_metrics":  {
+
+                                                },
+                            "risk_config":  {
+
+                                            },
+                            "attack_results":  [
+
+                                               ],
+                            "confusion_matrix":  {
+
+                                                 },
+                            "training_time":  null,
+                            "random_seed":  42,
+                            "threshold":  3,
+                            "selection_reason":  "Best corrected validation fusion F1",
+                            "limitations":  [
+                                                "Validation-only fusion result; not a test result"
+                                            ],
+                            "notes":  "Preserve as validation experiment.",
+                            "created_at":  "2026-11-21"
+                        },
+                        {
+                            "version":  "V5",
+                            "experiment_id":  "cicids2017_dos_hulk_mlp_ae_v5",
+                            "model_name":  "MLP + Autoencoder",
+                            "algorithm":  "Deep Learning",
+                            "architecture":  "MLP Classifier + Dense Autoencoder",
+                            "status":  "DESIGN_READY_NOT_TRAINED",
+                            "dataset":  "CICIDS2017",
+                            "dataset_version":  "Processed/validated project dataset",
+                            "training_source":  "data/splits/cicids2017/train",
+                            "validation_source":  "data/splits/cicids2017/val",
+                            "test_source":  "data/splits/cicids2017/test",
+                            "external_unseen_source":  null,
+                            "feature_count":  78,
+                            "feature_names":  [
+
+                                              ],
+                            "class_count":  null,
+                            "class_names":  [
+
+                                            ],
+                            "development_attack":  "DoS Hulk",
+                            "zero_day_attack":  "DoS Hulk",
+                            "zero_day_excluded_from_training":  true,
+                            "known_attacks":  [
+
+                                              ],
+                            "unseen_attacks":  [
+                                                   "DoS Hulk"
+                                               ],
+                            "training_config":  {
+                                                    "batch_size":  2048,
+                                                    "epochs":  2,
+                                                    "random_seed":  42
+                                                },
+                            "hyperparameters":  {
+                                                    "weight_decay":  0.0001,
+                                                    "AE_encoder_layers":  [
+                                                                              128,
+                                                                              64
+                                                                          ],
+                                                    "gradient_clip":  5,
+                                                    "dropout":  0.2,
+                                                    "MLP_hidden_layers":  [
+                                                                              256,
+                                                                              128,
+                                                                              64
+                                                                          ],
+                                                    "AE_latent_dim":  32,
+                                                    "AE_decoder_layers":  [
+                                                                              64,
+                                                                              128
+                                                                          ],
+                                                    "learning_rate":  0.001
+                                                },
+                            "loss_config":  {
+                                                "classification":  "CrossEntropyLoss",
+                                                "reconstruction":  "MSE",
+                                                "reconstruction_weight":  0.05
+                                            },
+                            "optimizer_config":  {
+                                                     "optimizer":  "AdamW"
+                                                 },
+                            "checkpoint":  {
+                                               "status":  "No V5 checkpoint yet",
+                                               "preserved":  true
+                                           },
+                            "training_metrics":  {
+
+                                                 },
+                            "validation_metrics":  {
+
+                                                   },
+                            "test_metrics":  {
+
+                                             },
+                            "external_unseen_metrics":  {
+
+                                                        },
+                            "anomaly_metrics":  {
+
+                                                },
+                            "risk_config":  {
+
+                                            },
+                            "attack_results":  [
+
+                                               ],
+                            "confusion_matrix":  {
+
+                                                 },
+                            "training_time":  null,
+                            "random_seed":  42,
+                            "threshold":  null,
+                            "selection_reason":  "Planned tabular deep-learning alternative to CNN",
+                            "limitations":  [
+
+                                            ],
+                            "notes":  "Compatibility audit passed. Training has NOT started.",
+                            "created_at":  "2026-11-21"
+                        }
+                    ]
+}

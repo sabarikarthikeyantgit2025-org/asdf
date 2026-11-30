@@ -1,0 +1,49 @@
+﻿{
+    "project":  "NeuroShield",
+    "architecture_version":  "1.0",
+    "architecture":  "Hybrid CNN + Autoencoder + Conditional LSTM",
+    "default_lstm_enabled":  false,
+    "latent_dimension":  64,
+    "training_enabled":  false,
+    "synthetic_temporal_sequences":  false,
+    "datasets":  {
+                     "cicids2017":  {
+                                        "input_features":  78
+                                    },
+                     "cicids2018":  {
+                                        "input_features":  79
+                                    },
+                     "ciciot2023":  {
+                                        "input_features":  46
+                                    },
+                     "unsw_nb15":  {
+                                       "input_features":  34,
+                                       "target":  "attack_cat"
+                                   }
+                 },
+    "branches":  {
+                     "cnn":  {
+                                 "enabled":  true,
+                                 "type":  "1D CNN",
+                                 "output_dimension":  64
+                             },
+                     "autoencoder":  {
+                                         "enabled":  true,
+                                         "encoder_output_dimension":  64,
+                                         "reconstruction_enabled":  true
+                                     },
+                     "lstm":  {
+                                  "enabled":  "conditional",
+                                  "output_dimension":  64,
+                                  "requires_verified_temporal_grouping":  true,
+                                  "artificial_sequences":  false
+                              },
+                     "fusion":  {
+                                    "type":  "concatenation"
+                                },
+                     "classifier":  {
+                                        "hidden_dimension":  128,
+                                        "dropout":  0.20
+                                    }
+                 }
+}

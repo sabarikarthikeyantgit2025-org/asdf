@@ -1,0 +1,30 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "partition": "validation",
+  "rows": 376034,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "test_data_used": false,
+  "training_performed": false,
+  "current_reference_threshold": 8.3937473,
+  "best_f1": {
+    "name": "FIXED_2.5",
+    "threshold": 2.5,
+    "accuracy": 0.9295143524255786,
+    "precision": 0.6253819326563995,
+    "recall": 0.5851285012994514,
+    "f1": 0.6045859378496516,
+    "fpr": 0.035553186254408266,
+    "balanced_accuracy": 0.7747876575225215
+  },
+  "best_balanced_accuracy": {
+    "name": "BENIGN_P94",
+    "threshold": 1.329431414604187,
+    "accuracy": 0.9130450969859109,
+    "precision": 0.5225164328003357,
+    "recall": 0.6473289055732024,
+    "f1": 0.5782644585461487,
+    "fpr": 0.0600022261016274,
+    "balanced_accuracy": 0.7936633397357875
+  }
+}

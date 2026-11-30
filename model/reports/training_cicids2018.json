@@ -1,0 +1,51 @@
+{
+  "dataset": "cicids2018",
+  "status": "completed",
+  "architecture": "CNN + Autoencoder",
+  "lstm_enabled": false,
+  "feature_count": 79,
+  "target": "Label",
+  "classes": [
+    "Benign",
+    "Bot",
+    "Brute Force -Web",
+    "Brute Force -XSS",
+    "DDOS attack-HOIC",
+    "DDOS attack-LOIC-UDP",
+    "DDoS attacks-LOIC-HTTP",
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-SlowHTTPTest",
+    "DoS attacks-Slowloris",
+    "FTP-BruteForce",
+    "Infilteration",
+    "SQL Injection",
+    "SSH-Bruteforce"
+  ],
+  "best_epoch": 1,
+  "best_validation_f1": 0.7674911722487141,
+  "history": [
+    {
+      "epoch": 1,
+      "train_rows": 11364030,
+      "train_loss": 0.356791121432878,
+      "train_accuracy": 0.9468084825541643,
+      "validation": {
+        "rows": 2435148,
+        "loss": 3.234275498434809,
+        "accuracy": 0.8377642755183669,
+        "weighted_precision": 0.7108408939339247,
+        "weighted_recall": 0.8377642755183669,
+        "weighted_f1": 0.7674911722487141
+      }
+    }
+  ],
+  "test": {
+    "rows": 2433765,
+    "loss": 3.226146539609916,
+    "accuracy": 0.8378121963295553,
+    "weighted_precision": 0.7108864372552322,
+    "weighted_recall": 0.8378121963295553,
+    "weighted_f1": 0.7675523798368031
+  }
+}

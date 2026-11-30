@@ -1,0 +1,32 @@
+{
+  "dataset": "cicids2017",
+  "experiment": "DoS Hulk True Zero-Day",
+  "data_domain": "preprocessed",
+  "validation_rows": 376034,
+  "test_used": false,
+  "training_performed": false,
+  "best_f1": {
+    "threshold": 2.25,
+    "accuracy": 0.929038331640224,
+    "precision": 0.6187671888078441,
+    "recall": 0.5977187409760324,
+    "f1": 0.6080608677770923,
+    "fpr": 0.037354571123946995,
+    "balanced_accuracy": 0.7801820849260427
+  },
+  "best_recall": {
+    "threshold": 0.25,
+    "recall": 0.7463470978920012,
+    "precision": 0.26378314384274665,
+    "f1": 0.389798811570597,
+    "fpr": 0.21129219341308245
+  },
+  "best_f1_fpr5": {
+    "threshold": 2.25,
+    "accuracy": 0.929038331640224,
+    "precision": 0.6187671888078441,
+    "recall": 0.5977187409760324,
+    "f1": 0.6080608677770923,
+    "fpr": 0.037354571123946995
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "dataset": "ciciot2023",
+  "evaluation_partition": "test",
+  "benign_label": "BenignTraffic",
+  "total_test_rows": 7002881,
+  "threshold_source": "benign_validation_percentiles",
+  "thresholds": {
+    "p95": {
+      "threshold": 1.1388277769088746,
+      "total_rows": 7002881,
+      "benign_rows": 164867,
+      "attack_rows": 6838014,
+      "true_positive_attack": 21417,
+      "false_negative_attack": 6816597,
+      "false_positive_benign": 8302,
+      "true_negative_benign": 156565,
+      "attack_detection_rate": 0.003132049744267853,
+      "false_positive_rate": 0.05035574129449799,
+      "precision": 0.7206500891685453,
+      "f1": 0.006236992614593491,
+      "specificity": 0.9496442587055021
+    },
+    "p99": {
+      "threshold": 3.2617907142639155,
+      "total_rows": 7002881,
+      "benign_rows": 164867,
+      "attack_rows": 6838014,
+      "true_positive_attack": 3534,
+      "false_negative_attack": 6834480,
+      "false_positive_benign": 1607,
+      "true_negative_benign": 163260,
+      "attack_detection_rate": 0.0005168167248560767,
+      "false_positive_rate": 0.009747250814292733,
+      "precision": 0.6874148998249368,
+      "f1": 0.001032856920528616,
+      "specificity": 0.9902527491857073
+    },
+    "p995": {
+      "threshold": 4.8915651893615575,
+      "total_rows": 7002881,
+      "benign_rows": 164867,
+      "attack_rows": 6838014,
+      "true_positive_attack": 1986,
+      "false_negative_attack": 6836028,
+      "false_positive_benign": 813,
+      "true_negative_benign": 164054,
+      "attack_detection_rate": 0.00029043520530961183,
+      "false_positive_rate": 0.004931247611711258,
+      "precision": 0.7095391211146839,
+      "f1": 0.0005806327405821502,
+      "specificity": 0.9950687523882887
+    },
+    "p999": {
+      "threshold": 15.630174301148386,
+      "total_rows": 7002881,
+      "benign_rows": 164867,
+      "attack_rows": 6838014,
+      "true_positive_attack": 515,
+      "false_negative_attack": 6837499,
+      "false_positive_benign": 171,
+      "true_negative_benign": 164696,
+      "attack_detection_rate": 7.531426522379158e-05,
+      "false_positive_rate": 0.0010371996821680507,
+      "precision": 0.750728862973761,
+      "f1": 0.00015061342067936888,
+      "specificity": 0.9989628003178319
+    }
+  },
+  "per_class_results": {
+    "p95": {
+      "DoS-TCP_Flood": {
+        "rows": 400921,
+        "predicted_anomaly": 241,
+        "predicted_normal": 400680,
+        "detection_rate": 0.0006011159305698629
+      },
+      "DDoS-TCP_Flood": {
+        "rows": 675724,
+        "predicted_anomaly": 354,
+        "predicted_normal": 675370,
+        "detection_rate": 0.000523882531921317
+      },
+      "DDoS-UDP_Flood": {
+        "rows": 812045,
+        "predicted_anomaly": 99,
+        "predicted_normal": 811946,
+        "detection_rate": 0.00012191442592467166
+      },
+      "DDoS-RSTFINFlood": {
+        "rows": 605610,
+        "predicted_anomaly": 360,
+        "predicted_normal": 605250,
+        "detection_rate": 0.0005944419676029127
+      },
+      "DDoS-ICMP_Flood": {
+        "rows": 1078860,
+        "predicted_anomaly": 228,
+        "predicted_normal": 1078632,
+        "detection_rate": 0.00021133418608531229
+      },
+      "DDoS-SynonymousIP_Flood": {
+        "rows": 539509,
+        "predicted_anomaly": 189,
+        "predicted_normal": 539320,
+        "detection_rate": 0.0003503185303674267
+      },
+      "BenignTraffic": {
+        "rows": 164867,
+        "predicted_anomaly": 8302,
+        "predicted_normal": 156565,
+        "detection_rate": 0.05035574129449799
+      },
+      "Mirai-greip_flood": {
+        "rows": 112682,
+        "predicted_anomaly": 360,
+        "predicted_normal": 112322,
+        "detection_rate": 0.0031948314726398183
+      },
+      "DDoS-PSHACK_Flood": {
+        "rows": 613167,
+        "predicted_anomaly": 142,
+        "predicted_normal": 613025,
+        "detection_rate": 0.0002315845438518381
+      },
+      "Mirai-greeth_flood": {
+        "rows": 149317,
+        "predicted_anomaly": 237,
+        "predicted_normal": 149080,
+        "detection_rate": 0.0015872271744007715
+      },
+      "DDoS-SYN_Flood": {
+        "rows": 609929,
+        "predicted_anomaly": 233,
+        "predicted_normal": 609696,
+        "detection_rate": 0.0003820116767689354
+      },
+      "DoS-SYN_Flood": {
+        "rows": 304589,
+        "predicted_anomaly": 145,
+        "predicted_normal": 304444,
+        "detection_rate": 0.00047605133474944926
+      },
+      "Mirai-udpplain": {
+        "rows": 133205,
+        "predicted_anomaly": 140,
+        "predicted_normal": 133065,
+        "detection_rate": 0.0010510115986637138
+      },
+      "DoS-UDP_Flood": {
+        "rows": 498723,
+        "predicted_anomaly": 304,
+        "predicted_normal": 498419,
+        "detection_rate": 0.0006095568080878564
+      },
+      "MITM-ArpSpoofing": {
+        "rows": 45953,
+        "predicted_anomaly": 8533,
+        "predicted_normal": 37420,
+        "detection_rate": 0.18568972645964354
+      },
+      "DDoS-ICMP_Fragmentation": {
+        "rows": 67847,
+        "predicted_anomaly": 138,
+        "predicted_normal": 67709,
+        "detection_rate": 0.0020339882382419266
+      },
+      "DDoS-UDP_Fragmentation": {
+        "rows": 42781,
+        "predicted_anomaly": 27,
+        "predicted_normal": 42754,
+        "detection_rate": 0.0006311212921624085
+      },
+      "Recon-PortScan": {
+        "rows": 12363,
+        "predicted_anomaly": 1150,
+        "predicted_normal": 11213,
+        "detection_rate": 0.09301949365040847
+      },
+      "DDoS-ACK_Fragmentation": {
+        "rows": 42473,
+        "predicted_anomaly": 136,
+        "predicted_normal": 42337,
+        "detection_rate": 0.0032020342335130556
+      },
+      "VulnerabilityScan": {
+        "rows": 5603,
+        "predicted_anomaly": 127,
+        "predicted_normal": 5476,
+        "detection_rate": 0.0226664286989113
+      },
+      "DNS_Spoofing": {
+        "rows": 26823,
+        "predicted_anomaly": 3448,
+        "predicted_normal": 23375,
+        "detection_rate": 0.12854639674905866
+      },
+      "DoS-HTTP_Flood": {
+        "rows": 10855,
+        "predicted_anomaly": 447,
+        "predicted_normal": 10408,
+        "detection_rate": 0.04117918010133579
+      },
+      "DDoS-HTTP_Flood": {
+        "rows": 4412,
+        "predicted_anomaly": 62,
+        "predicted_normal": 4350,
+        "detection_rate": 0.014052583862194016
+      },
+      "DictionaryBruteForce": {
+        "rows": 1957,
+        "predicted_anomaly": 494,
+        "predicted_normal": 1463,
+        "detection_rate": 0.2524271844660194
+      },
+      "Recon-HostDiscovery": {
+        "rows": 20184,
+        "predicted_anomaly": 1095,
+        "predicted_normal": 19089,
+        "detection_rate": 0.05425089179548157
+      },
+      "Recon-OSScan": {
+        "rows": 14794,
+        "predicted_anomaly": 1794,
+        "predicted_normal": 13000,
+        "detection_rate": 0.12126537785588752
+      },
+      "CommandInjection": {
+        "rows": 861,
+        "predicted_anomaly": 209,
+        "predicted_normal": 652,
+        "detection_rate": 0.24274099883855982
+      },
+      "Backdoor_Malware": {
+        "rows": 471,
+        "predicted_anomaly": 124,
+        "predicted_normal": 347,
+        "detection_rate": 0.2632696390658174
+      },
+      "BrowserHijacking": {
+        "rows": 933,
+        "predicted_anomaly": 113,
+        "predicted_normal": 820,
+        "detection_rate": 0.12111468381564845
+      },
+      "DDoS-SlowLoris": {
+        "rows": 3528,
+        "predicted_anomaly": 103,
+        "predicted_normal": 3425,
+        "detection_rate": 0.02919501133786848
+      },
+      "SqlInjection": {
+        "rows": 777,
+        "predicted_anomaly": 169,
+        "predicted_normal": 608,
+        "detection_rate": 0.2175032175032175
+      },
+      "Uploading_Attack": {
+        "rows": 171,
+        "predicted_anomaly": 6,
+        "predicted_normal": 165,
+        "detection_rate": 0.03508771929824561
+      },
+      "Recon-PingSweep": {
+        "rows": 358,
+        "predicted_anomaly": 140,
+        "predicted_normal": 218,
+        "detection_rate": 0.39106145251396646
+      },
+      "XSS": {
+        "rows": 589,
+        "predicted_anomaly": 70,
+        "predicted_normal": 519,
+        "detection_rate": 0.11884550084889643
+      }
+    },
+    "p99": {
+      "DoS-TCP_Flood": {
+        "rows": 400921,
+        "predicted_anomaly": 6,
+        "predicted_normal": 400915,
+        "detection_rate": 1.49655418399136e-05
+      },
+      "DDoS-TCP_Flood": {
+        "rows": 675724,
+        "predicted_anomaly": 16,
+        "predicted_normal": 675708,
+        "detection_rate": 2.367830652751715e-05
+      },
+      "DDoS-UDP_Flood": {
+        "rows": 812045,
+        "predicted_anomaly": 33,
+        "predicted_normal": 812012,
+        "detection_rate": 4.063814197489056e-05
+      },
+      "DDoS-RSTFINFlood": {
+        "rows": 605610,
+        "predicted_anomaly": 25,
+        "predicted_normal": 605585,
+        "detection_rate": 4.128069219464672e-05
+      },
+      "DDoS-ICMP_Flood": {
+        "rows": 1078860,
+        "predicted_anomaly": 76,
+        "predicted_normal": 1078784,
+        "detection_rate": 7.044472869510409e-05
+      },
+      "DDoS-SynonymousIP_Flood": {
+        "rows": 539509,
+        "predicted_anomaly": 45,
+        "predicted_normal": 539464,
+        "detection_rate": 8.340917389700635e-05
+      },
+      "BenignTraffic": {
+        "rows": 164867,
+        "predicted_anomaly": 1607,
+        "predicted_normal": 163260,
+        "detection_rate": 0.009747250814292733
+      },
+      "Mirai-greip_flood": {
+        "rows": 112682,
+        "predicted_anomaly": 81,
+        "predicted_normal": 112601,
+        "detection_rate": 0.0007188370813439591
+      },
+      "DDoS-PSHACK_Flood": {
+        "rows": 613167,
+        "predicted_anomaly": 7,
+        "predicted_normal": 613160,
+        "detection_rate": 1.141613948565399e-05
+      },
+      "Mirai-greeth_flood": {
+        "rows": 149317,
+        "predicted_anomaly": 37,
+        "predicted_normal": 149280,
+        "detection_rate": 0.00024779495971657614
+      },
+      "DDoS-SYN_Flood": {
+        "rows": 609929,
+        "predicted_anomaly": 7,
+        "predicted_normal": 609922,
+        "detection_rate": 1.1476745654002351e-05
+      },
+      "DoS-SYN_Flood": {
+        "rows": 304589,
+        "predicted_anomaly": 7,
+        "predicted_normal": 304582,
+        "detection_rate": 2.2981788574111344e-05
+      },
+      "Mirai-udpplain": {
+        "rows": 133205,
+        "predicted_anomaly": 30,
+        "predicted_normal": 133175,
+        "detection_rate": 0.00022521677114222438
+      },
+      "DoS-UDP_Flood": {
+        "rows": 498723,
+        "predicted_anomaly": 16,
+        "predicted_normal": 498707,
+        "detection_rate": 3.2081937267781914e-05
+      },
+      "MITM-ArpSpoofing": {
+        "rows": 45953,
+        "predicted_anomaly": 858,
+        "predicted_normal": 45095,
+        "detection_rate": 0.018671251060866537
+      },
+      "DDoS-ICMP_Fragmentation": {
+        "rows": 67847,
+        "predicted_anomaly": 54,
+        "predicted_normal": 67793,
+        "detection_rate": 0.0007959084410511887
+      },
+      "DDoS-UDP_Fragmentation": {
+        "rows": 42781,
+        "predicted_anomaly": 5,
+        "predicted_normal": 42776,
+        "detection_rate": 0.00011687431336340899
+      },
+      "Recon-PortScan": {
+        "rows": 12363,
+        "predicted_anomaly": 178,
+        "predicted_normal": 12185,
+        "detection_rate": 0.014397799886758877
+      },
+      "DDoS-ACK_Fragmentation": {
+        "rows": 42473,
+        "predicted_anomaly": 25,
+        "predicted_normal": 42448,
+        "detection_rate": 0.0005886092341016646
+      },
+      "VulnerabilityScan": {
+        "rows": 5603,
+        "predicted_anomaly": 23,
+        "predicted_normal": 5580,
+        "detection_rate": 0.004104943780117794
+      },
+      "DNS_Spoofing": {
+        "rows": 26823,
+        "predicted_anomaly": 753,
+        "predicted_normal": 26070,
+        "detection_rate": 0.02807292249189129
+      },
+      "DoS-HTTP_Flood": {
+        "rows": 10855,
+        "predicted_anomaly": 46,
+        "predicted_normal": 10809,
+        "detection_rate": 0.004237678489175495
+      },
+      "DDoS-HTTP_Flood": {
+        "rows": 4412,
+        "predicted_anomaly": 22,
+        "predicted_normal": 4390,
+        "detection_rate": 0.004986400725294651
+      },
+      "DictionaryBruteForce": {
+        "rows": 1957,
+        "predicted_anomaly": 361,
+        "predicted_normal": 1596,
+        "detection_rate": 0.18446601941747573
+      },
+      "Recon-HostDiscovery": {
+        "rows": 20184,
+        "predicted_anomaly": 359,
+        "predicted_normal": 19825,
+        "detection_rate": 0.01778636543797067
+      },
+      "Recon-OSScan": {
+        "rows": 14794,
+        "predicted_anomaly": 277,
+        "predicted_normal": 14517,
+        "detection_rate": 0.01872380694876301
+      },
+      "CommandInjection": {
+        "rows": 861,
+        "predicted_anomaly": 61,
+        "predicted_normal": 800,
+        "detection_rate": 0.07084785133565621
+      },
+      "Backdoor_Malware": {
+        "rows": 471,
+        "predicted_anomaly": 18,
+        "predicted_normal": 453,
+        "detection_rate": 0.03821656050955414
+      },
+      "BrowserHijacking": {
+        "rows": 933,
+        "predicted_anomaly": 13,
+        "predicted_normal": 920,
+        "detection_rate": 0.013933547695605574
+      },
+      "DDoS-SlowLoris": {
+        "rows": 3528,
+        "predicted_anomaly": 14,
+        "predicted_normal": 3514,
+        "detection_rate": 0.003968253968253968
+      },
+      "SqlInjection": {
+        "rows": 777,
+        "predicted_anomaly": 18,
+        "predicted_normal": 759,
+        "detection_rate": 0.023166023166023165
+      },
+      "Uploading_Attack": {
+        "rows": 171,
+        "predicted_anomaly": 2,
+        "predicted_normal": 169,
+        "detection_rate": 0.011695906432748537
+      },
+      "Recon-PingSweep": {
+        "rows": 358,
+        "predicted_anomaly": 47,
+        "predicted_normal": 311,
+        "detection_rate": 0.13128491620111732
+      },
+      "XSS": {
+        "rows": 589,
+        "predicted_anomaly": 14,
+        "predicted_normal": 575,
+        "detection_rate": 0.023769100169779286
+      }
+    },
+    "p995": {
+      "DoS-TCP_Flood": {
+        "rows": 400921,
+        "predicted_anomaly": 5,
+        "predicted_normal": 400916,
+        "detection_rate": 1.2471284866594667e-05
+      },
+      "DDoS-TCP_Flood": {
+        "rows": 675724,
+        "predicted_anomaly": 5,
+        "predicted_normal": 675719,
+        "detection_rate": 7.39947078984911e-06
+      },
+      "DDoS-UDP_Flood": {
+        "rows": 812045,
+        "predicted_anomaly": 29,
+        "predicted_normal": 812016,
+        "detection_rate": 3.571230658399473e-05
+      },
+      "DDoS-RSTFINFlood": {
+        "rows": 605610,
+        "predicted_anomaly": 9,
+        "predicted_normal": 605601,
+        "detection_rate": 1.4861049190072819e-05
+      },
+      "DDoS-ICMP_Flood": {
+        "rows": 1078860,
+        "predicted_anomaly": 49,
+        "predicted_normal": 1078811,
+        "detection_rate": 4.541831192184343e-05
+      },
+      "DDoS-SynonymousIP_Flood": {
+        "rows": 539509,
+        "predicted_anomaly": 35,
+        "predicted_normal": 539474,
+        "detection_rate": 6.487380191989383e-05
+      },
+      "BenignTraffic": {
+        "rows": 164867,
+        "predicted_anomaly": 813,
+        "predicted_normal": 164054,
+        "detection_rate": 0.004931247611711258
+      },
+      "Mirai-greip_flood": {
+        "rows": 112682,
+        "predicted_anomaly": 27,
+        "predicted_normal": 112655,
+        "detection_rate": 0.00023961236044798637
+      },
+      "DDoS-PSHACK_Flood": {
+        "rows": 613167,
+        "predicted_anomaly": 6,
+        "predicted_normal": 613161,
+        "detection_rate": 9.785262416274849e-06
+      },
+      "Mirai-greeth_flood": {
+        "rows": 149317,
+        "predicted_anomaly": 11,
+        "predicted_normal": 149306,
+        "detection_rate": 7.366877180763075e-05
+      },
+      "DDoS-SYN_Flood": {
+        "rows": 609929,
+        "predicted_anomaly": 4,
+        "predicted_normal": 609925,
+        "detection_rate": 6.558140373715629e-06
+      },
+      "DoS-SYN_Flood": {
+        "rows": 304589,
+        "predicted_anomaly": 5,
+        "predicted_normal": 304584,
+        "detection_rate": 1.641556326722239e-05
+      },
+      "Mirai-udpplain": {
+        "rows": 133205,
+        "predicted_anomaly": 24,
+        "predicted_normal": 133181,
+        "detection_rate": 0.0001801734169137795
+      },
+      "DoS-UDP_Flood": {
+        "rows": 498723,
+        "predicted_anomaly": 9,
+        "predicted_normal": 498714,
+        "detection_rate": 1.8046089713127328e-05
+      },
+      "MITM-ArpSpoofing": {
+        "rows": 45953,
+        "predicted_anomaly": 345,
+        "predicted_normal": 45608,
+        "detection_rate": 0.007507670881117663
+      },
+      "DDoS-ICMP_Fragmentation": {
+        "rows": 67847,
+        "predicted_anomaly": 49,
+        "predicted_normal": 67798,
+        "detection_rate": 0.0007222132150279304
+      },
+      "DDoS-UDP_Fragmentation": {
+        "rows": 42781,
+        "predicted_anomaly": 4,
+        "predicted_normal": 42777,
+        "detection_rate": 9.349945069072719e-05
+      },
+      "Recon-PortScan": {
+        "rows": 12363,
+        "predicted_anomaly": 109,
+        "predicted_normal": 12254,
+        "detection_rate": 0.008816630267734368
+      },
+      "DDoS-ACK_Fragmentation": {
+        "rows": 42473,
+        "predicted_anomaly": 19,
+        "predicted_normal": 42454,
+        "detection_rate": 0.00044734301791726506
+      },
+      "VulnerabilityScan": {
+        "rows": 5603,
+        "predicted_anomaly": 6,
+        "predicted_normal": 5597,
+        "detection_rate": 0.0010708548991611637
+      },
+      "DNS_Spoofing": {
+        "rows": 26823,
+        "predicted_anomaly": 488,
+        "predicted_normal": 26335,
+        "detection_rate": 0.0181933415352496
+      },
+      "DoS-HTTP_Flood": {
+        "rows": 10855,
+        "predicted_anomaly": 14,
+        "predicted_normal": 10841,
+        "detection_rate": 0.0012897282358360202
+      },
+      "DDoS-HTTP_Flood": {
+        "rows": 4412,
+        "predicted_anomaly": 13,
+        "predicted_normal": 4399,
+        "detection_rate": 0.0029465095194922937
+      },
+      "DictionaryBruteForce": {
+        "rows": 1957,
+        "predicted_anomaly": 220,
+        "predicted_normal": 1737,
+        "detection_rate": 0.11241696474195197
+      },
+      "Recon-HostDiscovery": {
+        "rows": 20184,
+        "predicted_anomaly": 240,
+        "predicted_normal": 19944,
+        "detection_rate": 0.011890606420927468
+      },
+      "Recon-OSScan": {
+        "rows": 14794,
+        "predicted_anomaly": 160,
+        "predicted_normal": 14634,
+        "detection_rate": 0.010815195349466
+      },
+      "CommandInjection": {
+        "rows": 861,
+        "predicted_anomaly": 28,
+        "predicted_normal": 833,
+        "detection_rate": 0.032520325203252036
+      },
+      "Backdoor_Malware": {
+        "rows": 471,
+        "predicted_anomaly": 7,
+        "predicted_normal": 464,
+        "detection_rate": 0.014861995753715499
+      },
+      "BrowserHijacking": {
+        "rows": 933,
+        "predicted_anomaly": 8,
+        "predicted_normal": 925,
+        "detection_rate": 0.00857449088960343
+      },
+      "DDoS-SlowLoris": {
+        "rows": 3528,
+        "predicted_anomaly": 5,
+        "predicted_normal": 3523,
+        "detection_rate": 0.001417233560090703
+      },
+      "SqlInjection": {
+        "rows": 777,
+        "predicted_anomaly": 6,
+        "predicted_normal": 771,
+        "detection_rate": 0.007722007722007722
+      },
+      "Uploading_Attack": {
+        "rows": 171,
+        "predicted_anomaly": 0,
+        "predicted_normal": 171,
+        "detection_rate": 0.0
+      },
+      "Recon-PingSweep": {
+        "rows": 358,
+        "predicted_anomaly": 37,
+        "predicted_normal": 321,
+        "detection_rate": 0.10335195530726257
+      },
+      "XSS": {
+        "rows": 589,
+        "predicted_anomaly": 10,
+        "predicted_normal": 579,
+        "detection_rate": 0.01697792869269949
+      }
+    },
+    "p999": {
+      "DoS-TCP_Flood": {
+        "rows": 400921,
+        "predicted_anomaly": 2,
+        "predicted_normal": 400919,
+        "detection_rate": 4.988513946637866e-06
+      },
+      "DDoS-TCP_Flood": {
+        "rows": 675724,
+        "predicted_anomaly": 0,
+        "predicted_normal": 675724,
+        "detection_rate": 0.0
+      },
+      "DDoS-UDP_Flood": {
+        "rows": 812045,
+        "predicted_anomaly": 14,
+        "predicted_normal": 812031,
+        "detection_rate": 1.7240423868135385e-05
+      },
+      "DDoS-RSTFINFlood": {
+        "rows": 605610,
+        "predicted_anomaly": 0,
+        "predicted_normal": 605610,
+        "detection_rate": 0.0
+      },
+      "DDoS-ICMP_Flood": {
+        "rows": 1078860,
+        "predicted_anomaly": 4,
+        "predicted_normal": 1078856,
+        "detection_rate": 3.7076172997423207e-06
+      },
+      "DDoS-SynonymousIP_Flood": {
+        "rows": 539509,
+        "predicted_anomaly": 24,
+        "predicted_normal": 539485,
+        "detection_rate": 4.448489274507005e-05
+      },
+      "BenignTraffic": {
+        "rows": 164867,
+        "predicted_anomaly": 171,
+        "predicted_normal": 164696,
+        "detection_rate": 0.0010371996821680507
+      },
+      "Mirai-greip_flood": {
+        "rows": 112682,
+        "predicted_anomaly": 15,
+        "predicted_normal": 112667,
+        "detection_rate": 0.0001331179780266591
+      },
+      "DDoS-PSHACK_Flood": {
+        "rows": 613167,
+        "predicted_anomaly": 0,
+        "predicted_normal": 613167,
+        "detection_rate": 0.0
+      },
+      "Mirai-greeth_flood": {
+        "rows": 149317,
+        "predicted_anomaly": 3,
+        "predicted_normal": 149314,
+        "detection_rate": 2.009148322026293e-05
+      },
+      "DDoS-SYN_Flood": {
+        "rows": 609929,
+        "predicted_anomaly": 0,
+        "predicted_normal": 609929,
+        "detection_rate": 0.0
+      },
+      "DoS-SYN_Flood": {
+        "rows": 304589,
+        "predicted_anomaly": 2,
+        "predicted_normal": 304587,
+        "detection_rate": 6.566225306888955e-06
+      },
+      "Mirai-udpplain": {
+        "rows": 133205,
+        "predicted_anomaly": 3,
+        "predicted_normal": 133202,
+        "detection_rate": 2.252167711422244e-05
+      },
+      "DoS-UDP_Flood": {
+        "rows": 498723,
+        "predicted_anomaly": 2,
+        "predicted_normal": 498721,
+        "detection_rate": 4.010242158472739e-06
+      },
+      "MITM-ArpSpoofing": {
+        "rows": 45953,
+        "predicted_anomaly": 73,
+        "predicted_normal": 45880,
+        "detection_rate": 0.001588579635714752
+      },
+      "DDoS-ICMP_Fragmentation": {
+        "rows": 67847,
+        "predicted_anomaly": 5,
+        "predicted_normal": 67842,
+        "detection_rate": 7.36952260232582e-05
+      },
+      "DDoS-UDP_Fragmentation": {
+        "rows": 42781,
+        "predicted_anomaly": 2,
+        "predicted_normal": 42779,
+        "detection_rate": 4.6749725345363595e-05
+      },
+      "Recon-PortScan": {
+        "rows": 12363,
+        "predicted_anomaly": 40,
+        "predicted_normal": 12323,
+        "detection_rate": 0.00323546064870986
+      },
+      "DDoS-ACK_Fragmentation": {
+        "rows": 42473,
+        "predicted_anomaly": 1,
+        "predicted_normal": 42472,
+        "detection_rate": 2.3544369364066585e-05
+      },
+      "VulnerabilityScan": {
+        "rows": 5603,
+        "predicted_anomaly": 1,
+        "predicted_normal": 5602,
+        "detection_rate": 0.0001784758165268606
+      },
+      "DNS_Spoofing": {
+        "rows": 26823,
+        "predicted_anomaly": 177,
+        "predicted_normal": 26646,
+        "detection_rate": 0.006598814450285203
+      },
+      "DoS-HTTP_Flood": {
+        "rows": 10855,
+        "predicted_anomaly": 0,
+        "predicted_normal": 10855,
+        "detection_rate": 0.0
+      },
+      "DDoS-HTTP_Flood": {
+        "rows": 4412,
+        "predicted_anomaly": 2,
+        "predicted_normal": 4410,
+        "detection_rate": 0.00045330915684496827
+      },
+      "DictionaryBruteForce": {
+        "rows": 1957,
+        "predicted_anomaly": 13,
+        "predicted_normal": 1944,
+        "detection_rate": 0.006642820643842616
+      },
+      "Recon-HostDiscovery": {
+        "rows": 20184,
+        "predicted_anomaly": 58,
+        "predicted_normal": 20126,
+        "detection_rate": 0.0028735632183908046
+      },
+      "Recon-OSScan": {
+        "rows": 14794,
+        "predicted_anomaly": 59,
+        "predicted_normal": 14735,
+        "detection_rate": 0.003988103285115587
+      },
+      "CommandInjection": {
+        "rows": 861,
+        "predicted_anomaly": 0,
+        "predicted_normal": 861,
+        "detection_rate": 0.0
+      },
+      "Backdoor_Malware": {
+        "rows": 471,
+        "predicted_anomaly": 2,
+        "predicted_normal": 469,
+        "detection_rate": 0.004246284501061571
+      },
+      "BrowserHijacking": {
+        "rows": 933,
+        "predicted_anomaly": 2,
+        "predicted_normal": 931,
+        "detection_rate": 0.0021436227224008574
+      },
+      "DDoS-SlowLoris": {
+        "rows": 3528,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3528,
+        "detection_rate": 0.0
+      },
+      "SqlInjection": {
+        "rows": 777,
+        "predicted_anomaly": 2,
+        "predicted_normal": 775,
+        "detection_rate": 0.002574002574002574
+      },
+      "Uploading_Attack": {
+        "rows": 171,
+        "predicted_anomaly": 0,
+        "predicted_normal": 171,
+        "detection_rate": 0.0
+      },
+      "Recon-PingSweep": {
+        "rows": 358,
+        "predicted_anomaly": 4,
+        "predicted_normal": 354,
+        "detection_rate": 0.0111731843575419
+      },
+      "XSS": {
+        "rows": 589,
+        "predicted_anomaly": 5,
+        "predicted_normal": 584,
+        "detection_rate": 0.008488964346349746
+      }
+    }
+  },
+  "methodology": {
+    "score": "mean_squared_reconstruction_error",
+    "decision_rule": "anomaly if reconstruction_error >= threshold",
+    "training_performed": false,
+    "threshold_selected_from_test": false,
+    "zero_day_claim": false,
+    "interpretation": "reconstruction-based anomaly-detection baseline"
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\ciciot2023\\best_model.pt"
+}

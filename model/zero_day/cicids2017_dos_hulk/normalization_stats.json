@@ -1,0 +1,12 @@
+{
+  "dataset": "cicids2017",
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "held_out_attack": "DoS Hulk",
+  "training_rows_used": 1820645,
+  "feature_count": 78,
+  "source": "zero_day_training_data_only",
+  "held_out_class_excluded": true,
+  "zero_variance_features": 8,
+  "mean_file": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_mean.npy",
+  "std_file": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\feature_std.npy"
+}

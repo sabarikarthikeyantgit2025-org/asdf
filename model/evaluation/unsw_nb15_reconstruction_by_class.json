@@ -1,0 +1,89 @@
+{
+  "dataset": "unsw_nb15",
+  "partition": "test",
+  "total_rows": 82332,
+  "benign_class": "Normal",
+  "classes": [
+    {
+      "class": "Normal",
+      "rows": 37000,
+      "percentage": 44.939999028324344,
+      "reconstruction_mean": 1.2091415066572058,
+      "reconstruction_std": 5.631860606103415,
+      "relative_to_benign": 1.0
+    },
+    {
+      "class": "Generic",
+      "rows": 18871,
+      "percentage": 22.92061409901375,
+      "reconstruction_mean": 0.4063825961568575,
+      "reconstruction_std": 0.7672400260602189,
+      "relative_to_benign": 0.3360918419551599
+    },
+    {
+      "class": "Exploits",
+      "rows": 11132,
+      "percentage": 13.520866734683961,
+      "reconstruction_mean": 1.2631702420030337,
+      "reconstruction_std": 13.706472273299038,
+      "relative_to_benign": 1.0446835503109937
+    },
+    {
+      "class": "Fuzzers",
+      "rows": 6062,
+      "percentage": 7.362872273235194,
+      "reconstruction_mean": 0.9725554536982599,
+      "reconstruction_std": 3.6811489717627013,
+      "relative_to_benign": 0.8043355127118149
+    },
+    {
+      "class": "DoS",
+      "rows": 4089,
+      "percentage": 4.9664771899140066,
+      "reconstruction_mean": 1.9489963377679465,
+      "reconstruction_std": 27.771915949013017,
+      "relative_to_benign": 1.6118844047924088
+    },
+    {
+      "class": "Reconnaissance",
+      "rows": 3496,
+      "percentage": 4.246222610892484,
+      "reconstruction_mean": 0.32322694879084896,
+      "reconstruction_std": 0.2724200816681698,
+      "relative_to_benign": 0.2673193724731546
+    },
+    {
+      "class": "Analysis",
+      "rows": 677,
+      "percentage": 0.8222805227615022,
+      "reconstruction_mean": 0.4042638611362111,
+      "reconstruction_std": 1.1946700584884729,
+      "relative_to_benign": 0.33433957804809755
+    },
+    {
+      "class": "Backdoor",
+      "rows": 583,
+      "percentage": 0.7081086333381917,
+      "reconstruction_mean": 0.3330282786442526,
+      "reconstruction_std": 0.3102911353921342,
+      "relative_to_benign": 0.2754253962920709
+    },
+    {
+      "class": "Shellcode",
+      "rows": 378,
+      "percentage": 0.4591167468299082,
+      "reconstruction_mean": 0.3318959804912093,
+      "reconstruction_std": 0.33468934197673056,
+      "relative_to_benign": 0.2744889482859367
+    },
+    {
+      "class": "Worms",
+      "rows": 44,
+      "percentage": 0.053442161006655976,
+      "reconstruction_mean": 0.7881550846452062,
+      "reconstruction_std": 0.9287807019741828,
+      "relative_to_benign": 0.651830311262857
+    }
+  ],
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\unsw_nb15\\best_model.pt"
+}

@@ -1,0 +1,41 @@
+{
+    "project":  "NeuroShield",
+    "version":  "1.0",
+    "training_enabled":  true,
+    "datasets":  {
+                     "CICIDS2017":  {
+                                        "path":  "data/processed/cicids2017",
+                                        "target":  "Label",
+                                        "classes":  15,
+                                        "rows":  2830743,
+                                        "status":  "cleaned_and_validated"
+                                    },
+                     "CICIDS2018":  {
+                                        "path":  "data/processed/cicids2018",
+                                        "target":  "Label",
+                                        "classes":  15,
+                                        "rows":  16232943,
+                                        "status":  "cleaned_and_validated"
+                                    },
+                     "CICIoT2023":  {
+                                        "path":  "data/processed/ciciot2023",
+                                        "target":  "label",
+                                        "classes":  34,
+                                        "rows":  46686579,
+                                        "status":  "cleaned_and_validated"
+                                    },
+                     "UNSW_NB15":  {
+                                       "path":  "data/processed/unsw_nb15",
+                                       "targets":  [
+                                                       "label",
+                                                       "attack_cat"
+                                                   ],
+                                       "classes":  10,
+                                       "rows":  257673,
+                                       "status":  "cleaned_and_validated"
+                                   }
+                 },
+    "attack_mapping":  "data/processed/attack_label_mapping.csv",
+    "feature_compatibility":  "data/processed/feature_compatibility_report.json",
+    "training_authorized":  true
+}

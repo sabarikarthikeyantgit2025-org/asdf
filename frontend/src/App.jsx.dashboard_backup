@@ -1,0 +1,318 @@
+﻿import { useEffect, useState } from "react";
+import axios from "axios";
+import {
+  Activity,
+  AlertTriangle,
+  BarChart3,
+  Brain,
+  CheckCircle2,
+  Database,
+  Gauge,
+  Shield,
+  ShieldAlert,
+  Zap,
+} from "lucide-react";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
+import "./App.css";
+
+const API = "http://127.0.0.1:8000";
+
+function StatCard({ icon: Icon, title, value, detail, className = "" }) {
+  return (
+    <div className={`stat-card ${className}`}>
+      <div className="stat-icon">
+        <Icon size={22} />
+      </div>
+      <div>
+        <p>{title}</p>
+        <h2>{value}</h2>
+        <span>{detail}</span>
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  const [backend, setBackend] = useState(false);
+  const [model, setModel] = useState(null);
+  const [history, setHistory] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    async function loadDashboard() {
+      try {
+        const [modelResponse, historyResponse] = await Promise.all([
+          axios.get(`${API}/model/status`),
+          axios.get(`${API}/history`),
+        ]);
+
+        setModel(modelResponse.data);
+        setHistory(historyResponse.data?.records || []);
+        setBackend(true);
+      } catch (error) {
+        console.warn("Backend unavailable:", error.message);
+        setBackend(false);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    loadDashboard();
+  }, []);
+
+  const latest = history[0];
+
+  const attackData = Object.entries(
+    history.reduce((counts, record) => {
+      const name = record.predicted_class || "UNKNOWN";
+      counts[name] = (counts[name] || 0) + 1;
+      return counts;
+    }, {})
+  ).map(([name, value]) => ({ name, value }));
+
+  return (
+    <div className="app">
+      <aside className="sidebar">
+        <div className="brand">
+          <div className="brand-logo">
+            <Shield size={25} />
+          </div>
+          <div>
+            <strong>NeuroShield</strong>
+            <small>AI Security Platform</small>
+          </div>
+        </div>
+
+        <nav>
+          <div className="nav-item active">
+            <Gauge size={19} />
+            Dashboard
+          </div>
+          <div className="nav-item">
+            <Activity size={19} />
+            Live Monitoring
+          </div>
+          <div className="nav-item">
+            <ShieldAlert size={19} />
+            Threats
+          </div>
+          <div className="nav-item">
+            <BarChart3 size={19} />
+            Analytics
+          </div>
+          <div className="nav-item">
+            <Database size={19} />
+            Prediction History
+          </div>
+          <div className="nav-item">
+            <Brain size={19} />
+            Models
+          </div>
+        </nav>
+
+        <div className="sidebar-status">
+          <div className={`status-dot ${backend ? "online" : "offline"}`} />
+          <div>
+            <strong>{backend ? "Backend Online" : "Backend Offline"}</strong>
+            <small>FastAPI service</small>
+          </div>
+        </div>
+      </aside>
+
+      <main className="main">
+        <header className="topbar">
+          <div>
+            <p className="eyebrow">SECURITY OPERATIONS CENTER</p>
+            <h1>NeuroShield Dashboard</h1>
+            <p className="subtitle">
+              Adaptive deep-learning framework for zero-day network intrusion detection
+            </p>
+          </div>
+
+          <div className="header-status">
+            <span className="live-dot" />
+            System Monitoring
+          </div>
+        </header>
+
+        <section className="hero-card">
+          <div>
+            <span className="badge">AI THREAT DETECTION</span>
+            <h2>Network security intelligence at a glance</h2>
+            <p>
+              Classification, anomaly detection, risk scoring and prediction history
+              from the NeuroShield API.
+            </p>
+          </div>
+          <div className="hero-icon">
+            <Brain size={54} />
+          </div>
+        </section>
+
+        <section className="stats-grid">
+          <StatCard
+            icon={Shield}
+            title="Detection Status"
+            value={backend ? "ACTIVE" : "OFFLINE"}
+            detail={backend ? "API responding" : "Start FastAPI backend"}
+          />
+          <StatCard
+            icon={Brain}
+            title="Model"
+            value={model?.dataset || "CICIDS2017"}
+            detail={model?.architecture || "CNN + Autoencoder"}
+          />
+          <StatCard
+            icon={Zap}
+            title="Latest Confidence"
+            value={latest ? `${(latest.confidence * 100).toFixed(1)}%` : "—"}
+            detail={latest?.predicted_class || "Awaiting prediction"}
+          />
+          <StatCard
+            icon={AlertTriangle}
+            title="Latest Risk"
+            value={latest?.risk_level?.toUpperCase() || "—"}
+            detail={
+              latest
+                ? `Anomaly ${Number(latest.anomaly_score).toFixed(4)}`
+                : "No recent event"
+            }
+          />
+        </section>
+
+        <section className="content-grid">
+          <div className="panel chart-panel">
+            <div className="panel-header">
+              <div>
+                <h3>Threat Distribution</h3>
+                <p>Predictions recorded by the NeuroShield history API</p>
+              </div>
+              <BarChart3 size={20} />
+            </div>
+
+            <div className="chart">
+              {attackData.length === 0 ? (
+                <div className="empty">No prediction data available.</div>
+              ) : (
+                <ResponsiveContainer width="100%" height={290}>
+                  <BarChart data={attackData}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="name" />
+                    <YAxis allowDecimals={false} />
+                    <Tooltip />
+                    <Bar dataKey="value" radius={[5, 5, 0, 0]} />
+                  </BarChart>
+                </ResponsiveContainer>
+              )}
+            </div>
+          </div>
+
+          <div className="panel model-panel">
+            <div className="panel-header">
+              <div>
+                <h3>Active Model</h3>
+                <p>Frozen inference configuration</p>
+              </div>
+              <Brain size={20} />
+            </div>
+
+            <div className="model-row">
+              <span>Dataset</span>
+              <strong>{model?.dataset || "CICIDS2017"}</strong>
+            </div>
+            <div className="model-row">
+              <span>Architecture</span>
+              <strong>{model?.architecture || "CNN + Autoencoder"}</strong>
+            </div>
+            <div className="model-row">
+              <span>Features</span>
+              <strong>{model?.feature_count || 78}</strong>
+            </div>
+            <div className="model-row">
+              <span>Device</span>
+              <strong>{model?.device || "CPU"}</strong>
+            </div>
+            <div className="model-row">
+              <span>LSTM</span>
+              <strong>{model?.lstm ? "Enabled" : "Disabled"}</strong>
+            </div>
+
+            <div className="model-ready">
+              <CheckCircle2 size={18} />
+              Frozen model ready for inference
+            </div>
+          </div>
+        </section>
+
+        <section className="panel">
+          <div className="panel-header">
+            <div>
+              <h3>Recent Predictions</h3>
+              <p>Persistent records from the NeuroShield history API</p>
+            </div>
+            <Database size={20} />
+          </div>
+
+          {loading ? (
+            <div className="empty">Loading prediction history...</div>
+          ) : history.length === 0 ? (
+            <div className="empty">No prediction records available.</div>
+          ) : (
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Threat</th>
+                    <th>Confidence</th>
+                    <th>Anomaly</th>
+                    <th>Risk</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {history.slice(0, 8).map((record) => (
+                    <tr key={record.id}>
+                      <td>#{record.id}</td>
+                      <td>
+                        <strong>{record.predicted_class}</strong>
+                      </td>
+                      <td>{(record.confidence * 100).toFixed(2)}%</td>
+                      <td>{Number(record.anomaly_score).toFixed(4)}</td>
+                      <td>
+                        <span className={`risk ${record.risk_level}`}>
+                          {record.risk_level}
+                        </span>
+                      </td>
+                      <td>
+                        {record.classification_malicious ? (
+                          <span className="malicious">Malicious</span>
+                        ) : (
+                          <span className="benign">Normal</span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </section>
+
+        <footer>
+          NeuroShield • CNN + Autoencoder • CICIDS2017 • Offline/API inference
+        </footer>
+      </main>
+    </div>
+  );
+}
+
+export default App;

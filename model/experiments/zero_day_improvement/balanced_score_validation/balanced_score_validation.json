@@ -1,0 +1,77 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "partition": "validation",
+  "selected_classes": [
+    "BENIGN",
+    "DoS Hulk"
+  ],
+  "rows": 376034,
+  "benign_rows": 341404,
+  "dos_hulk_rows": 34630,
+  "feature_count": 78,
+  "strategies": [
+    "uniform",
+    "sqrt_benign_scale",
+    "log_benign_scale"
+  ],
+  "best_results": [
+    {
+      "strategy": "uniform",
+      "best_f1_threshold": 4064582565888.0,
+      "best_f1": 0.6944511169829449,
+      "best_f1_precision": 0.8556147471672586,
+      "best_f1_recall": 0.5843777071902975,
+      "best_f1_accuracy": 0.9526425801922167,
+      "best_f1_fpr": 0.010002811917845134,
+      "best_balanced_threshold": 4064582565888.0,
+      "best_balanced_accuracy": 0.7871874476362262,
+      "best_balanced_recall": 0.5843777071902975,
+      "best_balanced_fpr": 0.010002811917845134,
+      "fpr5_available": true,
+      "fpr5_threshold": 4064582565888.0,
+      "fpr5_f1": 0.6944511169829449,
+      "fpr5_precision": 0.8556147471672586,
+      "fpr5_recall": 0.5843777071902975
+    },
+    {
+      "strategy": "sqrt_benign_scale",
+      "best_f1_threshold": 52951080960.0,
+      "best_f1": 0.6802562995916471,
+      "best_f1_precision": 0.8000156176792129,
+      "best_f1_recall": 0.5916835114062952,
+      "best_f1_accuracy": 0.9487759085614599,
+      "best_f1_fpr": 0.01500275333622336,
+      "best_balanced_threshold": 52951080960.0,
+      "best_balanced_accuracy": 0.7883403790350358,
+      "best_balanced_recall": 0.5916835114062952,
+      "best_balanced_fpr": 0.01500275333622336,
+      "fpr5_available": true,
+      "fpr5_threshold": 52951080960.0,
+      "fpr5_f1": 0.6802562995916471,
+      "fpr5_precision": 0.8000156176792129,
+      "fpr5_recall": 0.5916835114062952
+    },
+    {
+      "strategy": "log_benign_scale",
+      "best_f1_threshold": 2920762834944.0,
+      "best_f1": 0.6968659016954958,
+      "best_f1_precision": 0.8562710437710438,
+      "best_f1_recall": 0.5874963904129368,
+      "best_f1_accuracy": 0.9529297882638272,
+      "best_f1_fpr": 0.010002811917845134,
+      "best_balanced_threshold": 2920762834944.0,
+      "best_balanced_accuracy": 0.7887467892475458,
+      "best_balanced_recall": 0.5874963904129368,
+      "best_balanced_fpr": 0.010002811917845134,
+      "fpr5_available": true,
+      "fpr5_threshold": 2920762834944.0,
+      "fpr5_f1": 0.6968659016954958,
+      "fpr5_precision": 0.8562710437710438,
+      "fpr5_recall": 0.5874963904129368
+    }
+  ],
+  "training_performed": false,
+  "test_data_used": false,
+  "checkpoint_modified": false,
+  "dataset_modified": false
+}

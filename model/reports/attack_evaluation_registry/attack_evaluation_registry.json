@@ -1,0 +1,60 @@
+﻿{
+    "project":  "NeuroShield",
+    "registry_version":  "1.0",
+    "last_updated":  "2026-11-21T21:38:52.7915836+05:30",
+    "permanent_rules":  {
+                            "preserve_all_model_versions":  true,
+                            "preserve_all_attack_results":  true,
+                            "never_delete_completed_evaluations":  true,
+                            "validation_and_test_separate":  true,
+                            "zero_day_status_explicit":  true,
+                            "known_unseen_status_explicit":  true,
+                            "no_test_threshold_tuning":  true
+                        },
+    "evaluation_matrix":  {
+                              "purpose":  "Compare every completed model against multiple attack types",
+                              "dimensions":  [
+                                                 "Model Version",
+                                                 "Algorithm",
+                                                 "Architecture",
+                                                 "Dataset",
+                                                 "Attack",
+                                                 "Attack Family",
+                                                 "Known/Unseen",
+                                                 "Zero-Day",
+                                                 "Confidence",
+                                                 "Anomaly Score",
+                                                 "Risk Level",
+                                                 "Precision",
+                                                 "Recall",
+                                                 "F1",
+                                                 "Accuracy",
+                                                 "Balanced Accuracy",
+                                                 "FPR",
+                                                 "Specificity"
+                                             ]
+                          },
+    "attack_families":  [
+                            "BENIGN",
+                            "DoS",
+                            "DDoS",
+                            "PortScan/Reconnaissance",
+                            "Brute Force",
+                            "Bot/Botnet",
+                            "Web Attack",
+                            "Infiltration",
+                            "Exploitation",
+                            "Spoofing",
+                            "IoT/Mirai",
+                            "Other"
+                        ],
+    "evaluation_types":  [
+                             "VALIDATION",
+                             "TEST",
+                             "EXTERNAL_UNSEEN",
+                             "TRUE_ZERO_DAY"
+                         ],
+    "records":  [
+
+                ]
+}

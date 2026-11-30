@@ -1,0 +1,159 @@
+{
+  "dataset": "unsw_nb15",
+  "evaluation_partition": "test",
+  "rows": 82332,
+  "classes": [
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Normal",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "feature_count": 34,
+  "accuracy": 0.47196715736287226,
+  "weighted_precision": 0.3698532708573627,
+  "weighted_recall": 0.47196715736287226,
+  "weighted_f1": 0.3899670835859977,
+  "reconstruction_error_mean": 0.9970819194989968,
+  "reconstruction_error_std": 8.90460908406964,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      632,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      538,
+      44,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3175,
+      856,
+      0,
+      0,
+      58
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4014,
+      6336,
+      0,
+      0,
+      782
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3391,
+      2563,
+      0,
+      0,
+      108
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      18397,
+      430,
+      0,
+      0,
+      44
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      16050,
+      20455,
+      0,
+      0,
+      495
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1867,
+      1618,
+      0,
+      0,
+      11
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      214,
+      164,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      13,
+      25,
+      0,
+      0,
+      6
+    ]
+  ],
+  "preprocessing": {
+    "loader": "trainer_matching_pyarrow_loader",
+    "dtype": "float32",
+    "nan_to_num": {
+      "nan": 0.0,
+      "posinf": 0.0,
+      "neginf": 0.0
+    },
+    "normalization": "(x - training_mean) / training_std",
+    "batch_size": 2048,
+    "use_threads": false
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\unsw_nb15\\best_model.pt"
+}

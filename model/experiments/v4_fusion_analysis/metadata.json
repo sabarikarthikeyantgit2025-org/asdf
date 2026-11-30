@@ -1,0 +1,20 @@
+{
+  "experiment": "NeuroShield V4 Fusion Analysis",
+  "source_model": "CICIDS2017 DoS Hulk True Zero-Day V2",
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_2epoch\\checkpoints\\best_model.pt",
+  "dataset": "CICIDS2017",
+  "split": "validation_only",
+  "feature_count": 78,
+  "rows": 424893,
+  "training_performed": false,
+  "checkpoint_modified": false,
+  "test_data_used": false,
+  "dataset_modified": false,
+  "signals": [
+    "reconstruction_error",
+    "max_probability",
+    "benign_probability",
+    "predicted_class",
+    "binary_label"
+  ]
+}

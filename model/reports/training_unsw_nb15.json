@@ -1,0 +1,46 @@
+{
+  "dataset": "unsw_nb15",
+  "status": "completed",
+  "architecture": "CNN + Autoencoder",
+  "lstm_enabled": false,
+  "feature_count": 34,
+  "target": "attack_cat",
+  "classes": [
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Normal",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "best_epoch": 1,
+  "best_validation_f1": 0.2995012460239207,
+  "history": [
+    {
+      "epoch": 1,
+      "train_rows": 148816,
+      "train_loss": 2.3258318653825456,
+      "train_accuracy": 0.38196833673798514,
+      "validation": {
+        "rows": 26525,
+        "loss": 2.0439750788865734,
+        "accuracy": 0.4150424128180961,
+        "weighted_precision": 0.25102750251812633,
+        "weighted_recall": 0.4150424128180961,
+        "weighted_f1": 0.2995012460239207
+      }
+    }
+  ],
+  "test": {
+    "rows": 82332,
+    "loss": 2.052752334754298,
+    "accuracy": 0.47196715736287226,
+    "weighted_precision": 0.3698532708573627,
+    "weighted_recall": 0.47196715736287226,
+    "weighted_f1": 0.38996708358599774
+  }
+}

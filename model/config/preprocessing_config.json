@@ -1,0 +1,150 @@
+﻿{
+    "project":  "NeuroShield",
+    "version":  "1.0",
+    "preprocessing_version":  "1.0",
+    "training_enabled":  false,
+    "random_seed":  42,
+    "global_rules":  {
+                         "source_data_is_read_only":  true,
+                         "fit_statistics_only_on_training_partition":  true,
+                         "never_fit_on_test_data":  true,
+                         "fixed_feature_order_required":  true,
+                         "target_leakage_check":  true,
+                         "schema_validation_required":  true,
+                         "deterministic_processing":  true,
+                         "synthetic_temporal_sequences":  false
+                     },
+    "datasets":  {
+                     "cicids2017":  {
+                                        "source":  "data/processed/cicids2017",
+                                        "target_columns":  [
+                                                               "Label"
+                                                           ],
+                                        "numeric_scaler":  "RobustScaler",
+                                        "categorical_columns":  [
+
+                                                                ],
+                                        "excluded_columns":  [
+
+                                                             ],
+                                        "lstm_status":  "disabled",
+                                        "feature_order_file":  "model/config/feature_orders/cicids2017_feature_order.json"
+                                    },
+                     "cicids2018":  {
+                                        "source":  "data/processed/cicids2018",
+                                        "target_columns":  [
+                                                               "Label"
+                                                           ],
+                                        "numeric_scaler":  "RobustScaler",
+                                        "categorical_columns":  [
+                                                                    "Protocol"
+                                                                ],
+                                        "optional_numeric_columns":  [
+                                                                         "Src Port",
+                                                                         "Dst Port"
+                                                                     ],
+                                        "metadata_columns":  [
+                                                                 "Timestamp"
+                                                             ],
+                                        "excluded_columns":  [
+                                                                 "Flow ID",
+                                                                 "Src IP",
+                                                                 "Dst IP"
+                                                             ],
+                                        "lstm_status":  "conditional",
+                                        "feature_order_file":  "model/config/feature_orders/cicids2018_feature_order.json"
+                                    },
+                     "ciciot2023":  {
+                                        "source":  "data/processed/ciciot2023",
+                                        "target_columns":  [
+                                                               "label"
+                                                           ],
+                                        "numeric_scaler":  "RobustScaler",
+                                        "categorical_columns":  [
+
+                                                                ],
+                                        "excluded_columns":  [
+
+                                                             ],
+                                        "lstm_status":  "disabled",
+                                        "feature_order_file":  "model/config/feature_orders/ciciot2023_feature_order.json"
+                                    },
+                     "unsw_nb15":  {
+                                       "source":  "data/processed/unsw_nb15",
+                                       "target_columns":  [
+                                                              "attack_cat"
+                                                          ],
+                                       "numeric_scaler":  "RobustScaler",
+                                       "categorical_columns":  [
+                                                                   "proto",
+                                                                   "service",
+                                                                   "state"
+                                                               ],
+                                       "categorical_encoding":  {
+                                                                    "proto":  {
+                                                                                  "method":  "embedding_index",
+                                                                                  "unknown_policy":  "reserved_unknown_index"
+                                                                              },
+                                                                    "service":  {
+                                                                                    "method":  "one_hot",
+                                                                                    "unknown_policy":  "all_zero_or_unknown_bucket"
+                                                                                },
+                                                                    "state":  {
+                                                                                  "method":  "one_hot",
+                                                                                  "unknown_policy":  "all_zero_or_unknown_bucket"
+                                                                              }
+                                                                },
+                                       "excluded_columns":  [
+
+                                                            ],
+                                       "lstm_status":  "disabled",
+                                       "feature_order_file":  "model/config/feature_orders/unsw_nb15_feature_order.json"
+                                   }
+                 },
+    "artifacts":  {
+                      "directory":  "model/preprocessing/artifacts",
+                      "manifest":  "model/preprocessing/preprocessing_manifest.json",
+                      "scalers":  {
+                                      "cicids2017":  "cicids2017_scaler.joblib",
+                                      "cicids2018":  "cicids2018_scaler.joblib",
+                                      "ciciot2023":  "ciciot2023_scaler.joblib",
+                                      "unsw_nb15":  "unsw_nb15_scaler.joblib"
+                                  }
+                  },
+    "reproducibility":  {
+                            "random_seed":  42,
+                            "record_dataset_file_list":  true,
+                            "record_row_counts":  true,
+                            "record_feature_order":  true,
+                            "record_target_columns":  true,
+                            "record_category_vocabulary":  true,
+                            "record_scaler_parameters":  true,
+                            "record_software_versions":  true,
+                            "record_config_hash":  true,
+                            "record_input_data_hash":  true,
+                            "record_processing_timestamp":  true
+                        },
+    "fit_preprocessing_only_on_training_partition":  true,
+    "do_not_fit_on_validation_or_test":  true,
+    "source_data_policy":  "READ ONLY",
+    "value_handling":  {
+                           "missing_values":  "deterministic dataset-specific policy; no fitting on validation/test",
+                           "infinite_values":  "replace deterministically before scaling; no fitting on validation/test"
+                       },
+    "scaling":  {
+                    "method":  "RobustScaler",
+                    "fit_scope":  "training_partition_only",
+                    "transform_validation":  true,
+                    "transform_test":  true
+                },
+    "fitting_policy":  {
+                           "fit_only_on_training_partition":  true,
+                           "do_not_fit_on_validation":  true,
+                           "do_not_fit_on_test":  true,
+                           "validation_uses_training_fit":  true,
+                           "test_uses_training_fit":  true
+                       },
+    "fit_only_on_training_partition":  true,
+    "do_not_fit_on_test":  true,
+    "fit_preprocessing_on_training_partition":  true
+}

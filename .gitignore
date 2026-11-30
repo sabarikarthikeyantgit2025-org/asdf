@@ -1,0 +1,27 @@
+# Python
+.venv/
+.venv.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+kaggle.json
+**/kaggle.json
+.env
+*.env
+
+# Large datasets
+data/raw/
+data/preprocessed/
+
+# Temporary files
+*.tmp
+*.log
+
+# Large experiment artifact
+model/experiments/zero_day_improvement/per_feature_validation_errors/validation_per_feature_errors.npy

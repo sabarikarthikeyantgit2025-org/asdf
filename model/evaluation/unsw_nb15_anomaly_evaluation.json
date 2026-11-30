@@ -1,0 +1,328 @@
+{
+  "dataset": "unsw_nb15",
+  "evaluation_partition": "test",
+  "benign_label": "Normal",
+  "total_test_rows": 82332,
+  "threshold_source": "benign_validation_percentiles",
+  "thresholds": {
+    "p95": {
+      "threshold": 4.508245468139648,
+      "total_rows": 82332,
+      "benign_rows": 37000,
+      "attack_rows": 45332,
+      "true_positive_attack": 339,
+      "false_negative_attack": 44993,
+      "false_positive_benign": 1828,
+      "true_negative_benign": 35172,
+      "attack_detection_rate": 0.007478161122385953,
+      "false_positive_rate": 0.0494054054054054,
+      "precision": 0.15643747115828335,
+      "f1": 0.014273984715467695,
+      "specificity": 0.9505945945945946
+    },
+    "p99": {
+      "threshold": 7.521921730041503,
+      "total_rows": 82332,
+      "benign_rows": 37000,
+      "attack_rows": 45332,
+      "true_positive_attack": 244,
+      "false_negative_attack": 45088,
+      "false_positive_benign": 616,
+      "true_negative_benign": 36384,
+      "attack_detection_rate": 0.005382511250330892,
+      "false_positive_rate": 0.016648648648648647,
+      "precision": 0.2837209302325581,
+      "f1": 0.010564599930723935,
+      "specificity": 0.9833513513513513
+    },
+    "p995": {
+      "threshold": 11.081166820526079,
+      "total_rows": 82332,
+      "benign_rows": 37000,
+      "attack_rows": 45332,
+      "true_positive_attack": 207,
+      "false_negative_attack": 45125,
+      "false_positive_benign": 403,
+      "true_negative_benign": 36597,
+      "attack_detection_rate": 0.00456631077384629,
+      "false_positive_rate": 0.010891891891891893,
+      "precision": 0.33934426229508197,
+      "f1": 0.00901136215227896,
+      "specificity": 0.9891081081081081
+    },
+    "p999": {
+      "threshold": 44.15927506256197,
+      "total_rows": 82332,
+      "benign_rows": 37000,
+      "attack_rows": 45332,
+      "true_positive_attack": 56,
+      "false_negative_attack": 45276,
+      "false_positive_benign": 71,
+      "true_negative_benign": 36929,
+      "attack_detection_rate": 0.0012353304508956147,
+      "false_positive_rate": 0.001918918918918919,
+      "precision": 0.4409448818897638,
+      "f1": 0.0024637585516619374,
+      "specificity": 0.9980810810810811
+    }
+  },
+  "per_class_results": {
+    "p95": {
+      "Normal": {
+        "rows": 37000,
+        "predicted_anomaly": 1828,
+        "predicted_normal": 35172,
+        "detection_rate": 0.0494054054054054
+      },
+      "Reconnaissance": {
+        "rows": 3496,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3496,
+        "detection_rate": 0.0
+      },
+      "Backdoor": {
+        "rows": 583,
+        "predicted_anomaly": 0,
+        "predicted_normal": 583,
+        "detection_rate": 0.0
+      },
+      "DoS": {
+        "rows": 4089,
+        "predicted_anomaly": 43,
+        "predicted_normal": 4046,
+        "detection_rate": 0.010516018586451455
+      },
+      "Exploits": {
+        "rows": 11132,
+        "predicted_anomaly": 127,
+        "predicted_normal": 11005,
+        "detection_rate": 0.011408551922385915
+      },
+      "Analysis": {
+        "rows": 677,
+        "predicted_anomaly": 3,
+        "predicted_normal": 674,
+        "detection_rate": 0.004431314623338257
+      },
+      "Fuzzers": {
+        "rows": 6062,
+        "predicted_anomaly": 150,
+        "predicted_normal": 5912,
+        "detection_rate": 0.024744308808973936
+      },
+      "Worms": {
+        "rows": 44,
+        "predicted_anomaly": 1,
+        "predicted_normal": 43,
+        "detection_rate": 0.022727272727272728
+      },
+      "Shellcode": {
+        "rows": 378,
+        "predicted_anomaly": 0,
+        "predicted_normal": 378,
+        "detection_rate": 0.0
+      },
+      "Generic": {
+        "rows": 18871,
+        "predicted_anomaly": 15,
+        "predicted_normal": 18856,
+        "detection_rate": 0.0007948704361189126
+      }
+    },
+    "p99": {
+      "Normal": {
+        "rows": 37000,
+        "predicted_anomaly": 616,
+        "predicted_normal": 36384,
+        "detection_rate": 0.016648648648648647
+      },
+      "Reconnaissance": {
+        "rows": 3496,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3496,
+        "detection_rate": 0.0
+      },
+      "Backdoor": {
+        "rows": 583,
+        "predicted_anomaly": 0,
+        "predicted_normal": 583,
+        "detection_rate": 0.0
+      },
+      "DoS": {
+        "rows": 4089,
+        "predicted_anomaly": 25,
+        "predicted_normal": 4064,
+        "detection_rate": 0.006113964294448521
+      },
+      "Exploits": {
+        "rows": 11132,
+        "predicted_anomaly": 96,
+        "predicted_normal": 11036,
+        "detection_rate": 0.008623787279913761
+      },
+      "Analysis": {
+        "rows": 677,
+        "predicted_anomaly": 3,
+        "predicted_normal": 674,
+        "detection_rate": 0.004431314623338257
+      },
+      "Fuzzers": {
+        "rows": 6062,
+        "predicted_anomaly": 111,
+        "predicted_normal": 5951,
+        "detection_rate": 0.01831078851864071
+      },
+      "Worms": {
+        "rows": 44,
+        "predicted_anomaly": 0,
+        "predicted_normal": 44,
+        "detection_rate": 0.0
+      },
+      "Shellcode": {
+        "rows": 378,
+        "predicted_anomaly": 0,
+        "predicted_normal": 378,
+        "detection_rate": 0.0
+      },
+      "Generic": {
+        "rows": 18871,
+        "predicted_anomaly": 9,
+        "predicted_normal": 18862,
+        "detection_rate": 0.0004769222616713476
+      }
+    },
+    "p995": {
+      "Normal": {
+        "rows": 37000,
+        "predicted_anomaly": 403,
+        "predicted_normal": 36597,
+        "detection_rate": 0.010891891891891893
+      },
+      "Reconnaissance": {
+        "rows": 3496,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3496,
+        "detection_rate": 0.0
+      },
+      "Backdoor": {
+        "rows": 583,
+        "predicted_anomaly": 0,
+        "predicted_normal": 583,
+        "detection_rate": 0.0
+      },
+      "DoS": {
+        "rows": 4089,
+        "predicted_anomaly": 23,
+        "predicted_normal": 4066,
+        "detection_rate": 0.005624847150892639
+      },
+      "Exploits": {
+        "rows": 11132,
+        "predicted_anomaly": 81,
+        "predicted_normal": 11051,
+        "detection_rate": 0.007276320517427237
+      },
+      "Analysis": {
+        "rows": 677,
+        "predicted_anomaly": 2,
+        "predicted_normal": 675,
+        "detection_rate": 0.0029542097488921715
+      },
+      "Fuzzers": {
+        "rows": 6062,
+        "predicted_anomaly": 95,
+        "predicted_normal": 5967,
+        "detection_rate": 0.015671395579016825
+      },
+      "Worms": {
+        "rows": 44,
+        "predicted_anomaly": 0,
+        "predicted_normal": 44,
+        "detection_rate": 0.0
+      },
+      "Shellcode": {
+        "rows": 378,
+        "predicted_anomaly": 0,
+        "predicted_normal": 378,
+        "detection_rate": 0.0
+      },
+      "Generic": {
+        "rows": 18871,
+        "predicted_anomaly": 6,
+        "predicted_normal": 18865,
+        "detection_rate": 0.00031794817444756504
+      }
+    },
+    "p999": {
+      "Normal": {
+        "rows": 37000,
+        "predicted_anomaly": 71,
+        "predicted_normal": 36929,
+        "detection_rate": 0.001918918918918919
+      },
+      "Reconnaissance": {
+        "rows": 3496,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3496,
+        "detection_rate": 0.0
+      },
+      "Backdoor": {
+        "rows": 583,
+        "predicted_anomaly": 0,
+        "predicted_normal": 583,
+        "detection_rate": 0.0
+      },
+      "DoS": {
+        "rows": 4089,
+        "predicted_anomaly": 18,
+        "predicted_normal": 4071,
+        "detection_rate": 0.004402054292002935
+      },
+      "Exploits": {
+        "rows": 11132,
+        "predicted_anomaly": 32,
+        "predicted_normal": 11100,
+        "detection_rate": 0.002874595759971254
+      },
+      "Analysis": {
+        "rows": 677,
+        "predicted_anomaly": 0,
+        "predicted_normal": 677,
+        "detection_rate": 0.0
+      },
+      "Fuzzers": {
+        "rows": 6062,
+        "predicted_anomaly": 5,
+        "predicted_normal": 6057,
+        "detection_rate": 0.0008248102936324645
+      },
+      "Worms": {
+        "rows": 44,
+        "predicted_anomaly": 0,
+        "predicted_normal": 44,
+        "detection_rate": 0.0
+      },
+      "Shellcode": {
+        "rows": 378,
+        "predicted_anomaly": 0,
+        "predicted_normal": 378,
+        "detection_rate": 0.0
+      },
+      "Generic": {
+        "rows": 18871,
+        "predicted_anomaly": 1,
+        "predicted_normal": 18870,
+        "detection_rate": 5.299136240792751e-05
+      }
+    }
+  },
+  "methodology": {
+    "score": "mean_squared_reconstruction_error",
+    "decision_rule": "anomaly if reconstruction_error >= threshold",
+    "training_performed": false,
+    "threshold_selected_from_test": false,
+    "zero_day_claim": false,
+    "interpretation": "reconstruction-based anomaly-detection baseline"
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\unsw_nb15\\best_model.pt"
+}

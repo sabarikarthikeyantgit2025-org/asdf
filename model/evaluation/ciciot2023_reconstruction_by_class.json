@@ -1,0 +1,281 @@
+{
+  "dataset": "ciciot2023",
+  "partition": "test",
+  "total_rows": 7002881,
+  "benign_class": "BenignTraffic",
+  "classes": [
+    {
+      "class": "DDoS-ICMP_Flood",
+      "rows": 1078860,
+      "percentage": 15.405945067465804,
+      "reconstruction_mean": 0.005550614017091054,
+      "reconstruction_std": 0.15525426001231316,
+      "relative_to_benign": 0.011832884635609933
+    },
+    {
+      "class": "DDoS-UDP_Flood",
+      "rows": 812045,
+      "percentage": 11.59587032822634,
+      "reconstruction_mean": 0.007231749258349909,
+      "reconstruction_std": 0.8670427124327093,
+      "relative_to_benign": 0.015416754691323082
+    },
+    {
+      "class": "DDoS-TCP_Flood",
+      "rows": 675724,
+      "percentage": 9.649228653178598,
+      "reconstruction_mean": 0.007193585870365911,
+      "reconstruction_std": 0.06075986798169824,
+      "relative_to_benign": 0.015335397391765197
+    },
+    {
+      "class": "DDoS-PSHACK_Flood",
+      "rows": 613167,
+      "percentage": 8.755924882916046,
+      "reconstruction_mean": 0.013235572502888976,
+      "reconstruction_std": 0.055273912939464306,
+      "relative_to_benign": 0.028215797753311355
+    },
+    {
+      "class": "DDoS-SYN_Flood",
+      "rows": 609929,
+      "percentage": 8.709686770344947,
+      "reconstruction_mean": 0.010683917980281808,
+      "reconstruction_std": 0.05148992260642728,
+      "relative_to_benign": 0.022776141257115887
+    },
+    {
+      "class": "DDoS-RSTFINFlood",
+      "rows": 605610,
+      "percentage": 8.648012153854962,
+      "reconstruction_mean": 0.012502628858901839,
+      "reconstruction_std": 0.0702020267504977,
+      "relative_to_benign": 0.0266532971800417
+    },
+    {
+      "class": "DDoS-SynonymousIP_Flood",
+      "rows": 539509,
+      "percentage": 7.70410064086481,
+      "reconstruction_mean": 0.11260663660414108,
+      "reconstruction_std": 61.662236716212576,
+      "relative_to_benign": 0.24005656600117253
+    },
+    {
+      "class": "DoS-UDP_Flood",
+      "rows": 498723,
+      "percentage": 7.121683204384024,
+      "reconstruction_mean": 0.014455163526198937,
+      "reconstruction_std": 0.3145359511868475,
+      "relative_to_benign": 0.030815740721245436
+    },
+    {
+      "class": "DoS-TCP_Flood",
+      "rows": 400921,
+      "percentage": 5.7250865750824556,
+      "reconstruction_mean": 0.010982717462112705,
+      "reconstruction_std": 0.085368584463641,
+      "relative_to_benign": 0.02341312660446634
+    },
+    {
+      "class": "DoS-SYN_Flood",
+      "rows": 304589,
+      "percentage": 4.349481306336635,
+      "reconstruction_mean": 0.022798069764171144,
+      "reconstruction_std": 0.12466404348072542,
+      "relative_to_benign": 0.048601277012484935
+    },
+    {
+      "class": "BenignTraffic",
+      "rows": 164867,
+      "percentage": 2.354273905268417,
+      "reconstruction_mean": 0.46908376004841734,
+      "reconstruction_std": 5.803575944100305,
+      "relative_to_benign": 1.0
+    },
+    {
+      "class": "Mirai-greeth_flood",
+      "rows": 149317,
+      "percentage": 2.1322224381650923,
+      "reconstruction_mean": 0.020090341461943318,
+      "reconstruction_std": 0.19337097183692903,
+      "relative_to_benign": 0.042828900023888394
+    },
+    {
+      "class": "Mirai-udpplain",
+      "rows": 133205,
+      "percentage": 1.9021457026043995,
+      "reconstruction_mean": 0.03226121115593995,
+      "reconstruction_std": 0.2273274506789196,
+      "relative_to_benign": 0.06877494789546765
+    },
+    {
+      "class": "Mirai-greip_flood",
+      "rows": 112682,
+      "percentage": 1.6090806055393487,
+      "reconstruction_mean": 0.036706831527790675,
+      "reconstruction_std": 0.9722900935425965,
+      "relative_to_benign": 0.07825219002252798
+    },
+    {
+      "class": "DDoS-ICMP_Fragmentation",
+      "rows": 67847,
+      "percentage": 0.9688441085890221,
+      "reconstruction_mean": 0.05983357677812835,
+      "reconstruction_std": 4.645569833629955,
+      "relative_to_benign": 0.12755414250954353
+    },
+    {
+      "class": "MITM-ArpSpoofing",
+      "rows": 45953,
+      "percentage": 0.6562013548423856,
+      "reconstruction_mean": 2.0930057862234883,
+      "reconstruction_std": 184.83902695462558,
+      "relative_to_benign": 4.461902040709009
+    },
+    {
+      "class": "DDoS-UDP_Fragmentation",
+      "rows": 42781,
+      "percentage": 0.6109057115207298,
+      "reconstruction_mean": 0.04886958797736733,
+      "reconstruction_std": 0.1623834023840674,
+      "relative_to_benign": 0.10418094195442444
+    },
+    {
+      "class": "DDoS-ACK_Fragmentation",
+      "rows": 42473,
+      "percentage": 0.6065075216900015,
+      "reconstruction_mean": 0.09672189777320941,
+      "reconstruction_std": 0.27722748831080574,
+      "relative_to_benign": 0.2061932345797392
+    },
+    {
+      "class": "DNS_Spoofing",
+      "rows": 26823,
+      "percentage": 0.38302807087540114,
+      "reconstruction_mean": 0.9091264828572923,
+      "reconstruction_std": 4.152236156988901,
+      "relative_to_benign": 1.9380898685630368
+    },
+    {
+      "class": "Recon-HostDiscovery",
+      "rows": 20184,
+      "percentage": 0.2882242322838272,
+      "reconstruction_mean": 0.5389134771544213,
+      "reconstruction_std": 1.693199161641152,
+      "relative_to_benign": 1.1488640687513811
+    },
+    {
+      "class": "Recon-OSScan",
+      "rows": 14794,
+      "percentage": 0.211255910246083,
+      "reconstruction_mean": 0.7626944297638328,
+      "reconstruction_std": 3.9977348132977943,
+      "relative_to_benign": 1.6259237575931214
+    },
+    {
+      "class": "Recon-PortScan",
+      "rows": 12363,
+      "percentage": 0.176541626224978,
+      "reconstruction_mean": 2.940501575866925,
+      "reconstruction_std": 254.37101926654992,
+      "relative_to_benign": 6.268606646206246
+    },
+    {
+      "class": "DoS-HTTP_Flood",
+      "rows": 10855,
+      "percentage": 0.15500763185894492,
+      "reconstruction_mean": 0.41927497457508695,
+      "reconstruction_std": 0.45517819003823085,
+      "relative_to_benign": 0.8938168623271262
+    },
+    {
+      "class": "VulnerabilityScan",
+      "rows": 5603,
+      "percentage": 0.08000992734276079,
+      "reconstruction_mean": 0.30811590175359627,
+      "reconstruction_std": 0.45410505871210355,
+      "relative_to_benign": 0.6568462351410194
+    },
+    {
+      "class": "DDoS-HTTP_Flood",
+      "rows": 4412,
+      "percentage": 0.06300264134147074,
+      "reconstruction_mean": 0.42082707878488856,
+      "reconstruction_std": 2.839235385702246,
+      "relative_to_benign": 0.8971256620383791
+    },
+    {
+      "class": "DDoS-SlowLoris",
+      "rows": 3528,
+      "percentage": 0.05037926533379619,
+      "reconstruction_mean": 0.4015556552791609,
+      "reconstruction_std": 0.3929604766875079,
+      "relative_to_benign": 0.8560425439535864
+    },
+    {
+      "class": "DictionaryBruteForce",
+      "rows": 1957,
+      "percentage": 0.02794564122965962,
+      "reconstruction_mean": 2.4342231581984093,
+      "reconstruction_std": 14.649695547598066,
+      "relative_to_benign": 5.189314500990519
+    },
+    {
+      "class": "BrowserHijacking",
+      "rows": 933,
+      "percentage": 0.013323088026199501,
+      "reconstruction_mean": 0.6420899547021617,
+      "reconstruction_std": 1.2993771451283618,
+      "relative_to_benign": 1.3688172761211925
+    },
+    {
+      "class": "CommandInjection",
+      "rows": 861,
+      "percentage": 0.012294939754081214,
+      "reconstruction_mean": 0.9669453295923415,
+      "reconstruction_std": 1.3605265653847947,
+      "relative_to_benign": 2.061348978469296
+    },
+    {
+      "class": "SqlInjection",
+      "rows": 777,
+      "percentage": 0.011095433436609875,
+      "reconstruction_mean": 0.8393993180729401,
+      "reconstruction_std": 1.3761890746546064,
+      "relative_to_benign": 1.7894444224338526
+    },
+    {
+      "class": "XSS",
+      "rows": 589,
+      "percentage": 0.00841082405941212,
+      "reconstruction_mean": 0.7584983439189469,
+      "reconstruction_std": 2.1834042484216596,
+      "relative_to_benign": 1.616978477022221
+    },
+    {
+      "class": "Backdoor_Malware",
+      "rows": 471,
+      "percentage": 0.006725803280107144,
+      "reconstruction_mean": 0.9645363909138995,
+      "reconstruction_std": 1.5878552996802096,
+      "relative_to_benign": 2.0562135658125174
+    },
+    {
+      "class": "Recon-PingSweep",
+      "rows": 358,
+      "percentage": 0.00511218168636594,
+      "reconstruction_mean": 1.942710295069817,
+      "reconstruction_std": 3.5139261288606773,
+      "relative_to_benign": 4.141499792849994
+    },
+    {
+      "class": "Uploading_Attack",
+      "rows": 171,
+      "percentage": 0.002441852146280938,
+      "reconstruction_mean": 0.3819810773371256,
+      "reconstruction_std": 0.4939649838363121,
+      "relative_to_benign": 0.814313156562271
+    }
+  ],
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\ciciot2023\\best_model.pt"
+}

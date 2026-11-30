@@ -1,0 +1,40 @@
+{
+  "version": "V7",
+  "architecture": "Random Forest",
+  "dataset": "CICIDS2017",
+  "held_out_attack": "DoS Hulk",
+  "training_rows_available": 863984,
+  "training_rows_selected": 500000,
+  "features": 78,
+  "classes": 14,
+  "class_names": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack \u2013 Brute Force",
+    "Web Attack \u2013 Sql Injection",
+    "Web Attack \u2013 XSS"
+  ],
+  "n_estimators": 300,
+  "max_depth": 24,
+  "min_samples_leaf": 2,
+  "class_weight": "balanced_subsample",
+  "random_seed": 42,
+  "validation_used_for_training": false,
+  "test_used_for_training": false,
+  "external_dataset_used": false,
+  "safety": {
+    "training_performed": true,
+    "previous_versions_modified": false,
+    "dataset_modified": false,
+    "version_deleted": false
+  }
+}

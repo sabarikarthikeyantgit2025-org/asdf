@@ -1,0 +1,31 @@
+{
+  "version": "V6",
+  "architecture": "MLP Classifier",
+  "autoencoder": false,
+  "cnn": false,
+  "lstm": false,
+  "attention": false,
+  "dataset": "cicids2017",
+  "held_out_attack": "DoS Hulk",
+  "training_rows": 1819095,
+  "feature_count": 78,
+  "epochs": 2,
+  "batch_size": 2048,
+  "seed": 42,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5248108208924206,
+      "accuracy": 0.7665668917786042,
+      "elapsed_seconds": 47.840150117874146
+    },
+    {
+      "epoch": 2,
+      "loss": 0.13098991330992887,
+      "accuracy": 0.8809990682179876,
+      "elapsed_seconds": 49.55049538612366
+    }
+  ],
+  "test_used_for_training": false,
+  "dos_hulk_used_for_training": false
+}

@@ -1,0 +1,268 @@
+NEUROSHIELD MISSING / INFINITE-VALUE IMPLEMENTATION AUDIT
+====================================================================
+READ-ONLY SOURCE AND CONFIGURATION INSPECTION
+Parquet rows loaded: NO
+Training samples created: NO
+Configuration modified: NO
+Dataset files modified: NO
+
+[1] IMPLEMENTATION REFERENCES
+
+FILE: model\preprocessing\build_preprocessing_setup.py
+  L10: from sklearn.preprocessing import RobustScaler
+  L80: missing_required = sorted(required - set(df.columns))
+  L81: if missing_required:
+  L83: f"{dataset}: {file.name} missing required features: "
+  L84: f"{missing_required}"
+  L89: target_missing = [
+  L94: if target_missing:
+  L96: f"{dataset}: {file.name} missing target columns: "
+  L97: f"{target_missing}"
+  L113: Memory-conscious two-pass RobustScaler fitting.
+  L119: Fit RobustScaler on the deterministic sample.
+  L179: sample_df = sample_df.replace([np.inf, -np.inf], np.nan)
+  L181: # Median imputation for scaler fitting only.
+  L183: sample_df = sample_df.fillna(sample_df.median(numeric_only=True))
+  L185: scaler = RobustScaler()
+  L225: df = df.replace([np.inf, -np.inf], np.nan)
+  L228: df = df.fillna(medians)
+  L234: scaler = RobustScaler()
+  L248: "scaler_type": "RobustScaler",
+  L353: "scaler": "RobustScaler",
+
+FILE: model\preprocessing\validate_final_preprocessing_contract.py
+  L92: print("Cannot continue because required configuration is missing.")
+  L309: # 8. Missing/infinite handling
+  L311: print("[8] Missing/infinite-value policy")
+  L313: missing_policy = pre.get("missing_value_policy")
+  L315: if missing_policy is None:
+  L316: missing_policy = pre.get("missing_values")
+  L318: if missing_policy is not None:
+  L319: print(f"  PASS: missing-value policy is defined: {missing_policy}")
+  L321: review("missing-value policy key not found at expected location")
+
+FILE: model\preprocessing\validate_preprocessing_artifacts.py
+  L240: "RobustScaler",
+  L241: "Scaler type = RobustScaler",
+
+FILE: model\training\validate_parquet_schema.py
+  L219: missing = [
+  L225: if missing:
+  L229: f"missing required features: {missing}"
+  L237: f"missing target: {target}"
+
+FILE: preprocessing\analyze_feature_compatibility.py
+  L32: print(f"\nAnalyzing {name}...")
+
+FILE: preprocessing\audit_cicids2018.py
+  L15: total_missing_labels = 0
+  L23: missing_labels = 0
+  L36: missing_labels += int(values.isna().sum())
+  L38: valid = values.dropna()
+  L44: print("Missing labels:", f"{missing_labels:,}")
+  L54: total_missing_labels += missing_labels
+  L64: print("Total missing labels:", f"{total_missing_labels:,}")
+
+FILE: preprocessing\clean_cicids2017.py
+  L26: total_missing = 0
+  L44: file_missing = 0
+  L75: chunk[label_col].isna()
+  L101: infinite_count = int(np.isinf(numeric).sum())
+  L106: chunk[feature_cols] = chunk[feature_cols].replace(
+  L107: [np.inf, -np.inf], np.nan
+  L110: missing_count = int(
+  L111: chunk[feature_cols].isna().sum().sum()
+  L114: file_missing += missing_count
+  L115: total_missing += missing_count
+  L171: "missing_feature_values": file_missing,
+  L180: print(f"  Missing values: {file_missing:,}")
+  L190: "missing_feature_values": total_missing,
+  L191: "infinite_values_replaced_with_missing": total_infinite,
+  L213: print(f"Missing values: {total_missing:,}")
+
+FILE: preprocessing\clean_cicids2018.py
+  L23: "missing_values": 0,
+  L52: file_missing = 0
+  L68: raise ValueError("Label column missing")
+  L79: non_null = int(original.notna().sum())
+  L82: numeric_ratio = converted.notna().sum() / non_null
+  L113: header_mask = labels.str.lower().eq("label").fillna(False)
+  L120: valid_mask = labels.notna() & labels.ne("")
+  L143: # Replace positive and negative infinity.
+  L147: infinite_mask = np.isinf(numeric_values.to_numpy())
+  L150: chunk[numeric_columns] = numeric_values.replace(
+  L151: [np.inf, -np.inf], np.nan
+  L154: file_missing += int(chunk.isna().sum().sum())
+  L197: summary["missing_values"] += file_missing
+  L208: "missing_values": file_missing,
+  L216: print("Missing values:", f"{file_missing:,}")
+
+FILE: preprocessing\clean_ciciot2023.py
+  L97: nonempty = chunk[col].notna().sum()
+  L100: numeric.notna().sum() / nonempty
+  L129: chunk[numeric_cols] = chunk[numeric_cols].replace(
+  L130: [np.inf, -np.inf], np.nan
+  L134: chunk[target].notna()
+
+FILE: preprocessing\clean_datasets.py
+  L38: non_empty = sample[col].notna().sum()
+  L43: numeric_ratio = converted.notna().sum() / non_empty
+  L66: # Replace positive and negative infinity
+  L73: chunk[numeric_cols] = chunk[numeric_cols].replace(
+  L74: [np.inf, -np.inf], np.nan
+  L77: # Remove rows with missing or empty target labels
+  L81: chunk[target_column].notna()
+
+FILE: preprocessing\clean_unsw_nb15.py
+  L27: "missing_values": 0,
+  L59: raise ValueError(f"Missing required target column: {col}")
+  L95: infinite_count += int(np.isinf(values).sum())
+  L97: df[col] = df[col].replace(
+  L98: [np.inf, -np.inf], np.nan
+  L101: missing_count = int(df.isna().sum().sum())
+  L121: summary["missing_values"] += missing_count
+  L130: "missing_values": missing_count,
+  L142: print("Missing values:", f"{missing_count:,}")
+
+FILE: preprocessing\dataset_summary.py
+  L23: MISSING_SUMMARY = OUTPUT_DIR / "dataset_missing_values.csv"
+  L46: missing_counts = Counter()
+  L74: for column, count in chunk.isna().sum().items():
+  L75: missing_counts[column] += int(count)
+  L80: .fillna("MISSING")
+  L102: for column, count in chunk.isna().sum().items():
+  L103: missing_counts[column] += int(count)
+  L108: .fillna("MISSING")
+  L144: missing_results = [
+  L149: "missing_count": count
+  L151: for column, count in missing_counts.items()
+  L159: return file_result, label_results, missing_results, error_message
+  L165: missing_results = []
+  L199: result, labels, missing, error = process_file(
+  L207: missing_results.extend(missing)
+  L222: # Save missing-value summary
+  L224: missing_results,
+  L226: "dataset", "file", "column", "missing_count"
+  L228: ).to_csv(MISSING_SUMMARY, index=False)
+  L269: print(MISSING_SUMMARY)
+
+FILE: preprocessing\inspect_unsw_nb15.py
+  L22: print("\nMissing values:", f"{df.isna().sum().sum():,}")
+  L27: print(df[target].value_counts(dropna=False).to_string())
+
+FILE: preprocessing\prepare_ciciot2023_sample.py
+  L78: raise ValueError("Label column missing")
+  L89: if df[target].isna().any():
+  L90: raise ValueError("Missing labels found")
+  L124: missing_classes = set(quotas) - set(reservoirs)
+  L126: if missing_classes:
+  L128: "Classes missing from sample: "
+  L129: + ", ".join(sorted(missing_classes))
+
+FILE: preprocessing\validate_cicids2017.py
+  L29: total_missing = 0
+  L72: file_missing = 0
+  L86: file_missing += int(
+  L87: df[feature_cols].isna().sum().sum()
+  L95: file_infinite += int(np.isinf(numeric).sum())
+  L100: labels.isna()
+  L113: total_missing += file_missing
+  L123: "missing_values": file_missing,
+  L138: print(f"  Missing values: {file_missing:,}")
+  L153: expected_missing = cleaning_summary["missing_feature_values"]
+  L167: "missing_count_matches": total_missing == expected_missing,
+  L179: "total_missing_values": total_missing,
+
+FILE: preprocessing\validate_cicids2018.py
+  L26: item["file"].replace(".csv", ".parquet"): item
+  L34: total_missing = 0
+  L50: "missing": False,
+  L62: missing = 0
+  L91: missing += int(df.isna().sum().sum())
+  L94: raise ValueError("Label column missing")
+  L99: label_values.isna()
+  L101: | label_values.str.lower().eq("label").fillna(False)
+  L113: np.isinf(numeric_df.to_numpy()).sum()
+  L121: checks["missing"] = missing == expected_file["missing_values"]
+  L132: total_missing += missing
+  L140: print("  Missing values:", f"{missing:,}")
+  L163: "missing_values_match": total_missing == expected["missing_values"],
+  L181: print("Missing values:", f"{total_missing:,}")
+  L191: "missing_values": total_missing,
+
+FILE: preprocessing\validate_ciciot2023.py
+  L21: total_missing = 0
+  L36: missing = 0
+  L44: raise ValueError("Label column missing")
+  L61: missing += int(df.isna().sum().sum())
+  L70: na_value=np.nan
+  L72: infinite += int(np.isinf(values).sum())
+  L74: counts = df[label_column].value_counts(dropna=False)
+  L83: total_missing += missing
+  L90: "missing_values": missing,
+  L95: print("Missing values:", f"{missing:,}")
+  L130: f"Missing values: {total_missing:,}",
+  L153: print("Missing values:", f"{total_missing:,}")
+
+FILE: preprocessing\validate_unsw_nb15.py
+  L29: raise FileNotFoundError(f"Missing summary: {SUMMARY_FILE}")
+  L39: errors.append(f"Missing file: {filename}")
+  L59: errors.append(f"{filename}: missing target columns")
+  L94: missing = int(df.isna().sum().sum())
+  L95: if missing != 0:
+  L96: errors.append(f"{filename}: unexpected missing values ({missing})")
+  L98: print("  PASS: No missing values")
+  L101: infinite = int(np.isinf(numeric.to_numpy()).sum())
+  L108: missing_categories = [
+  L111: if missing_categories:
+  L113: f"{filename}: missing categorical columns {missing_categories}"
+
+Python files containing relevant references: 18
+
+[2] CONFIGURATION POLICY KEYS
+
+FILE: model\config\preprocessing_config.json
+  value_handling = {'missing_values': 'deterministic dataset-specific policy; no fitting on validation/test', 'infinite_values': 'replace deterministically before scaling; no fitting on validation/test'}
+  value_handling.missing_values = 'deterministic dataset-specific policy; no fitting on validation/test'
+  value_handling.infinite_values = 'replace deterministically before scaling; no fitting on validation/test'
+
+FILE: model\config\training_pipeline_config.json
+  No matching policy keys found.
+
+[3] FINAL VALIDATOR POLICY-KEY CHECK
+  L92: print("Cannot continue because required configuration is missing.")
+  L155: fit_training = pre.get("preprocessing_policy", {}).get(
+  L167: no_test_fit = pre.get("preprocessing_policy", {}).get(
+  L177: review("explicit do_not_fit_on_test flag not found; verify through existing policy")
+  L237: scaler_policy = pre.get("scaling", {})
+  L239: if not scaler_policy:
+  L240: scaler_policy = pre.get("scaling_policy", {})
+  L243: scaler_policy.get("method", "")
+  L254: f"scaling method = {scaler_policy.get('method', pre.get('scaler_type'))}"
+  L309: # 8. Missing/infinite handling
+  L311: print("[8] Missing/infinite-value policy")
+  L313: missing_policy = pre.get("missing_value_policy")
+  L315: if missing_policy is None:
+  L316: missing_policy = pre.get("missing_values")
+  L318: if missing_policy is not None:
+  L319: print(f"  PASS: missing-value policy is defined: {missing_policy}")
+  L321: review("missing-value policy key not found at expected location")
+  L323: infinite_policy = pre.get("infinite_value_policy")
+  L325: if infinite_policy is None:
+  L326: infinite_policy = pre.get("infinite_values")
+  L328: if infinite_policy is not None:
+  L329: print(f"  PASS: infinite-value policy is defined: {infinite_policy}")
+  L331: review("infinite-value policy key not found at expected location")
+  L403: source_policy = pipe.get("source_data_policy", {})
+  L405: read_only = source_policy.get("read_only")
+  L410: "source data policy = READ ONLY"
+  L413: review("read_only flag not found in expected location")
+
+[4] AUDIT LIMITATIONS
+- This is source/configuration inspection only.
+- Matching a keyword does not prove that the policy is correctly applied.
+- No Parquet data was opened or scanned.
+- No preprocessing artifacts or scalers were regenerated.
+- No training or sample preparation was performed.
+
+END OF AUDIT

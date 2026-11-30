@@ -1,0 +1,129 @@
+{
+  "dataset": "cicids2017",
+  "partition": "test",
+  "total_rows": 423351,
+  "benign_class": "BENIGN",
+  "classes": [
+    {
+      "class": "BENIGN",
+      "rows": 339965,
+      "percentage": 80.30334167156803,
+      "reconstruction_mean": 0.5709530759320257,
+      "reconstruction_std": 23.3602801515451,
+      "relative_to_benign": 1.0
+    },
+    {
+      "class": "DoS Hulk",
+      "rows": 34589,
+      "percentage": 8.170288956445125,
+      "reconstruction_mean": 1.4416652863224921,
+      "reconstruction_std": 1.329212917602182,
+      "relative_to_benign": 2.525015359570684
+    },
+    {
+      "class": "PortScan",
+      "rows": 23728,
+      "percentage": 5.604805468748155,
+      "reconstruction_mean": 0.14775091311369978,
+      "reconstruction_std": 0.5187642282430861,
+      "relative_to_benign": 0.2587794327449952
+    },
+    {
+      "class": "DDoS",
+      "rows": 19172,
+      "percentage": 4.528629907570787,
+      "reconstruction_mean": 0.812015137320974,
+      "reconstruction_std": 0.8651061190109202,
+      "relative_to_benign": 1.42220993554582
+    },
+    {
+      "class": "DoS GoldenEye",
+      "rows": 1567,
+      "percentage": 0.37014203344269886,
+      "reconstruction_mean": 2.0043911357180244,
+      "reconstruction_std": 4.4407449275702735,
+      "relative_to_benign": 3.5106057226262415
+    },
+    {
+      "class": "FTP-Patator",
+      "rows": 1172,
+      "percentage": 0.2768388405838182,
+      "reconstruction_mean": 0.4034174974155914,
+      "reconstruction_std": 0.31253280474816636,
+      "relative_to_benign": 0.7065685682786652
+    },
+    {
+      "class": "DoS Slowhttptest",
+      "rows": 878,
+      "percentage": 0.207392919823031,
+      "reconstruction_mean": 4.835369082765998,
+      "reconstruction_std": 5.600148483117748,
+      "relative_to_benign": 8.468943047329633
+    },
+    {
+      "class": "DoS slowloris",
+      "rows": 855,
+      "percentage": 0.20196007568188099,
+      "reconstruction_mean": 3.632070098433927,
+      "reconstruction_std": 3.449482271648032,
+      "relative_to_benign": 6.3614161155098845
+    },
+    {
+      "class": "SSH-Patator",
+      "rows": 826,
+      "percentage": 0.19510996785173532,
+      "reconstruction_mean": 0.09867946551909747,
+      "reconstruction_std": 0.046704492561099105,
+      "relative_to_benign": 0.17283288185813306
+    },
+    {
+      "class": "Bot",
+      "rows": 273,
+      "percentage": 0.06448549784930235,
+      "reconstruction_mean": 0.8102979403630499,
+      "reconstruction_std": 4.676472719972601,
+      "relative_to_benign": 1.4192023381962113
+    },
+    {
+      "class": "Web Attack \ufffd Brute Force",
+      "rows": 218,
+      "percentage": 0.051493914033508836,
+      "reconstruction_mean": 0.2311610511478481,
+      "reconstruction_std": 0.07337997774615308,
+      "relative_to_benign": 0.40486873771631765
+    },
+    {
+      "class": "Web Attack \ufffd XSS",
+      "rows": 95,
+      "percentage": 0.02244000840909789,
+      "reconstruction_mean": 0.2469774645410086,
+      "reconstruction_std": 0.08379596594822436,
+      "relative_to_benign": 0.4325705122751844
+    },
+    {
+      "class": "Infiltration",
+      "rows": 5,
+      "percentage": 0.0011810530741630468,
+      "reconstruction_mean": 110.95923896729946,
+      "reconstruction_std": 219.61468766945825,
+      "relative_to_benign": 194.34038215166672
+    },
+    {
+      "class": "Web Attack \ufffd Sql Injection",
+      "rows": 5,
+      "percentage": 0.0011810530741630468,
+      "reconstruction_mean": 0.0940155878663063,
+      "reconstruction_std": 0.01268110760520775,
+      "relative_to_benign": 0.1646642987479049
+    },
+    {
+      "class": "Heartbleed",
+      "rows": 3,
+      "percentage": 0.000708631844497828,
+      "reconstruction_mean": 3.639220635096232,
+      "reconstruction_std": 0.22149906276388828,
+      "relative_to_benign": 6.373939975987617
+    }
+  ],
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\cicids2017\\best_model.pt"
+}

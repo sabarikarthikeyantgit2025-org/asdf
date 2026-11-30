@@ -1,0 +1,86 @@
+{
+  "project": "NeuroShield",
+  "experiment": "V5 MLP + Autoencoder Zero-Day",
+  "status": "TRAINED_PENDING_EVALUATION",
+  "dataset": "CICIDS2017",
+  "zero_day_attack": "DoS Hulk",
+  "zero_day_attack_used_for_training": false,
+  "architecture": {
+    "name": "MLP + Autoencoder",
+    "classifier_hidden_layers": [
+      256,
+      128,
+      64
+    ],
+    "autoencoder_layers": [
+      128,
+      64,
+      32
+    ],
+    "latent_dimension": 32,
+    "cnn": false,
+    "lstm": false,
+    "attention": false
+  },
+  "data_domain": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\data\\preprocessed\\cicids2017",
+  "feature_count": 78,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack \ufffd Brute Force",
+    "Web Attack \ufffd Sql Injection",
+    "Web Attack \ufffd XSS"
+  ],
+  "normalization": {
+    "source": "DoS-Hulk-excluded preprocessed training data",
+    "mean_path": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_mlp_ae\\feature_mean.npy",
+    "std_path": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_mlp_ae\\feature_std.npy"
+  },
+  "training": {
+    "epochs": 2,
+    "batch_size": 2048,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "reconstruction_weight": 0.05,
+    "gradient_clip": 5.0,
+    "device": "cpu",
+    "random_seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3730838036936228,
+      "classification_loss": 0.35491612910568,
+      "reconstruction_loss": 0.36335346571733484,
+      "train_accuracy": 0.9354920920882435,
+      "validation_benign_reconstruction_mse": 0.16464474031062576,
+      "elapsed_seconds": 43.78758263587952
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.25424616838988817,
+      "classification_loss": 0.24682835665894046,
+      "reconstruction_loss": 0.14835622771408064,
+      "train_accuracy": 0.9637260421444048,
+      "validation_benign_reconstruction_mse": 0.12149401922422988,
+      "elapsed_seconds": 43.32567024230957
+    }
+  ],
+  "best_validation_benign_reconstruction_mse": 0.12149401922422988,
+  "elapsed_seconds": 87.18558192253113,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\experiments\\zero_day_mlp_ae\\checkpoints\\best_model.pt",
+  "v2_checkpoint_preserved": true,
+  "baseline_checkpoint_preserved": true,
+  "test_used_for_training": false,
+  "test_threshold_tuning": false,
+  "cic_ton_iot_training": false
+}

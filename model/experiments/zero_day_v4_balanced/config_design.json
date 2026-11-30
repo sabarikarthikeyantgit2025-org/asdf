@@ -1,0 +1,92 @@
+﻿{
+  "project": "NeuroShield",
+  "experiment": "V4 Balanced Zero-Day Training",
+  "status": "DESIGN_ONLY_NOT_TRAINED",
+
+  "dataset": "CICIDS2017",
+
+  "zero_day_attack": {
+    "name": "DoS Hulk",
+    "excluded_from_training": true,
+    "excluded_from_training_reason": "True zero-day evaluation requirement"
+  },
+
+  "training_data": {
+    "source": "data/splits/cicids2017/train",
+    "eligible_classes": "All CICIDS2017 training classes except DoS Hulk",
+    "sampling_strategy": "class_balanced_streaming",
+    "sampling_unit": "training_rows",
+    "replacement": false,
+    "random_seed": 42,
+    "use_validation_data": false,
+    "use_test_data": false,
+    "use_zero_day_attack_data": false
+  },
+
+  "architecture": {
+    "model": "CNN + Autoencoder",
+    "cnn_branch": true,
+    "autoencoder_branch": true,
+    "lstm_branch": false,
+    "attention_branch": false,
+    "latent_dimension": 64,
+    "dropout": 0.20,
+    "architecture_change": false
+  },
+
+  "loss": {
+    "classification": "CrossEntropyLoss",
+    "class_weighting": "retain_existing_v2_method",
+    "reconstruction_loss": "MSE",
+    "reconstruction_weight": 0.05
+  },
+
+  "optimization": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "epochs": 2
+  },
+
+  "evaluation": {
+    "threshold_selection": "validation_only",
+    "test_used_for_threshold_selection": false,
+    "primary_metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "balanced_accuracy",
+      "false_positive_rate",
+      "specificity",
+      "accuracy"
+    ],
+    "minimum_success_target": {
+      "precision": 0.80,
+      "recall": 0.80,
+      "f1": 0.80,
+      "balanced_accuracy": 0.80
+    },
+    "stop_rule": "Do not claim success unless all four minimum success metrics are independently achieved on untouched test data."
+  },
+
+  "integrity_rules": {
+    "preserve_v1": true,
+    "preserve_v2": true,
+    "preserve_original_datasets": true,
+    "preserve_existing_checkpoints": true,
+    "no_external_dataset_training": true,
+    "no_cic_ton_iot_training": true,
+    "no_test_data_training": true,
+    "no_threshold_tuning_on_test": true
+  },
+
+  "comparison": {
+    "baseline": "V2",
+    "v2_test_f1": 0.663180,
+    "v2_test_precision": 0.753662,
+    "v2_test_recall": 0.592096,
+    "v2_test_balanced_accuracy": 0.786203,
+    "v4_must_be_compared_against_v2": true
+  }
+}

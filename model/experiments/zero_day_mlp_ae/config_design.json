@@ -1,0 +1,95 @@
+﻿{
+  "project": "NeuroShield",
+  "experiment": "MLP + Autoencoder Zero-Day Architecture",
+  "status": "DESIGN_ONLY_NOT_TRAINED",
+
+  "dataset": "CICIDS2017",
+
+  "zero_day_attack": {
+    "name": "DoS Hulk",
+    "excluded_from_training": true,
+    "excluded_from_training_reason": "True zero-day evaluation requirement"
+  },
+
+  "training_data": {
+    "source": "data/splits/cicids2017/train",
+    "validation_source": "data/splits/cicids2017/val",
+    "test_source": "data/splits/cicids2017/test",
+    "zero_day_attack_used_for_training": false,
+    "random_seed": 42
+  },
+
+  "architecture": {
+    "name": "MLP + Autoencoder",
+    "classifier": {
+      "type": "MLP",
+      "input_dim": 78,
+      "hidden_layers": [256, 128, 64],
+      "activation": "ReLU",
+      "dropout": 0.20,
+      "output": "known_attack_classes"
+    },
+    "autoencoder": {
+      "type": "Dense Autoencoder",
+      "input_dim": 78,
+      "encoder_layers": [128, 64],
+      "latent_dim": 32,
+      "decoder_layers": [64, 128],
+      "output_dim": 78,
+      "reconstruction_loss": "MSE"
+    },
+    "cnn": false,
+    "lstm": false,
+    "attention": false
+  },
+
+  "loss": {
+    "classification": "CrossEntropyLoss",
+    "classification_class_weights": "retain_v2_method",
+    "reconstruction": "MSE",
+    "reconstruction_weight": 0.05
+  },
+
+  "optimization": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "epochs": 2,
+    "batch_size": 2048
+  },
+
+  "evaluation": {
+    "threshold_selection": "validation_only",
+    "test_threshold_selection": false,
+    "primary_metrics": [
+      "precision",
+      "recall",
+      "f1",
+      "balanced_accuracy",
+      "false_positive_rate",
+      "specificity",
+      "accuracy"
+    ],
+    "comparison_baseline": "V2 CNN + Autoencoder"
+  },
+
+  "success_target": {
+    "precision": 0.80,
+    "recall": 0.80,
+    "f1": 0.80,
+    "balanced_accuracy": 0.80,
+    "require_all_metrics": true
+  },
+
+  "integrity_rules": {
+    "preserve_v1": true,
+    "preserve_v2": true,
+    "preserve_v4_balanced_design": true,
+    "preserve_original_datasets": true,
+    "no_test_training": true,
+    "no_zero_day_training": true,
+    "no_cic_ton_iot_training": true,
+    "no_test_threshold_tuning": true
+  }
+}

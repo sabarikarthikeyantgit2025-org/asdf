@@ -1,0 +1,37 @@
+{
+  "project": "NeuroShield",
+  "experiment": "V7 Random Forest True Zero-Day DoS Hulk",
+  "evaluation_type": "final_untouched_test",
+  "held_out_attack": "DoS Hulk",
+  "threshold": 0.06,
+  "threshold_source": "validation_only",
+  "test_used_for_threshold_selection": false,
+  "training_used": false,
+  "external_dataset_used": false,
+  "zero_day_score_definition": "1 - maximum known-class probability",
+  "model": {
+    "algorithm": "Random Forest",
+    "trees": 300,
+    "max_depth": 24,
+    "min_samples_leaf": 2,
+    "features": 78,
+    "training_rows": 500000,
+    "random_seed": 42
+  },
+  "test_rows": 374554,
+  "benign_rows": 339965,
+  "held_out_rows": 34589,
+  "metrics": {
+    "accuracy": 0.9332139024012559,
+    "precision": 0.6158238567626422,
+    "recall": 0.7358408742663852,
+    "f1": 0.6705040898852724,
+    "fpr": 0.046704807847866694,
+    "specificity": 0.9532951921521333,
+    "balanced_accuracy": 0.8445680332092593,
+    "tn": 324087,
+    "fp": 15878,
+    "fn": 9137,
+    "tp": 25452
+  }
+}

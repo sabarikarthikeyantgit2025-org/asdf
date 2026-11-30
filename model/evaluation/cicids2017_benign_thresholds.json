@@ -1,0 +1,19 @@
+{
+  "dataset": "cicids2017",
+  "partition": "validation",
+  "total_validation_rows": 424893,
+  "benign_label": "BENIGN",
+  "benign_validation_rows": 341404,
+  "benign_mean": 0.6529850200590706,
+  "benign_std": 33.692236690116246,
+  "benign_min": 0.002551557030528784,
+  "benign_median": 0.07594983279705048,
+  "benign_max": 9414.1259765625,
+  "thresholds": {
+    "p95": 1.2326517820358247,
+    "p99": 8.488577966690052,
+    "p995": 9.817128586769076,
+    "p999": 21.40786164283768
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\cicids2017\\best_model.pt"
+}

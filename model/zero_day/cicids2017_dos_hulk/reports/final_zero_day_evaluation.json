@@ -1,0 +1,75 @@
+{
+  "experiment": "CICIDS2017 DoS Hulk True Zero-Day",
+  "dataset": "cicids2017",
+  "protocol": "leave_one_attack_class_out",
+  "held_out_attack": "DoS Hulk",
+  "architecture": "CNN + Autoencoder",
+  "use_lstm": false,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\checkpoints\\best_model.pt",
+  "threshold_report": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\zero_day\\cicids2017_dos_hulk\\reports\\zero_day_threshold_report.json",
+  "threshold_source": "BENIGN validation rows only",
+  "threshold_percentile": "P99",
+  "fixed_threshold": 8.393747329711914,
+  "test_partition": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\data\\preprocessed\\cicids2017\\test",
+  "full_test_partition_rows": 423351,
+  "test_rows": 374554,
+  "benign_test_rows": 339965,
+  "held_out_attack_test_rows": 34589,
+  "do_not_use_attack_for_threshold_selection": true,
+  "metrics": {
+    "threshold": 8.393747329711914,
+    "confusion_matrix": {
+      "true_negative": 336497,
+      "false_positive": 3468,
+      "false_negative": 34344,
+      "true_positive": 245
+    },
+    "accuracy": 0.8990479343432456,
+    "precision": 0.06598437920818745,
+    "recall": 0.007083176732487207,
+    "f1": 0.012793065636259203,
+    "attack_detection_rate": 0.007083176732487207,
+    "false_positive_rate": 0.010201050108099362
+  },
+  "class_statistics": {
+    "BENIGN": {
+      "rows": 339965,
+      "mean_reconstruction_error": 0.5591774017309821,
+      "median_reconstruction_error": 0.0791826844215393,
+      "percentiles": {
+        "p90": 0.6868164181709291,
+        "p95": 1.6413670063018797,
+        "p99": 8.455343017578121,
+        "p995": 10.47706266403198,
+        "p999": 20.805408721925986
+      },
+      "min": 0.0022605769336223602,
+      "max": 4687.15966796875
+    },
+    "DoS Hulk": {
+      "rows": 34589,
+      "mean_reconstruction_error": 2.783669687991622,
+      "median_reconstruction_error": 2.9630000591278076,
+      "percentiles": {
+        "p90": 6.130290412902832,
+        "p95": 6.512956523895263,
+        "p99": 8.096507682800295,
+        "p995": 8.563503932952873,
+        "p999": 10.086368835449221
+      },
+      "min": 0.05631567910313606,
+      "max": 12.168984413146973
+    }
+  },
+  "test_reconstruction_percentiles": {
+    "p90": 1.678235113620759,
+    "p95": 3.938125741481777,
+    "p99": 8.364757232665955,
+    "p995": 10.320707931518534,
+    "p999": 19.734273538589505
+  },
+  "test_mean_reconstruction_error": 0.7646029576974629,
+  "test_median_reconstruction_error": 0.08898642659187317,
+  "baseline_checkpoint_preserved": true,
+  "test_data_used_only_for_final_evaluation": true
+}

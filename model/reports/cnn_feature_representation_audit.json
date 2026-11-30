@@ -1,0 +1,1541 @@
+{
+    "CICIDS2017": {
+        "files": 8,
+        "unique_columns": 79,
+        "schema_variants": 1,
+        "categories": {
+            "NUMERIC": [
+                {
+                    "name": "ACK Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Average Packet Size",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Avg Bwd Segment Size",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Avg Fwd Segment Size",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Avg Bulk Rate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Avg Bytes/Bulk",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Avg Packets/Bulk",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Header Length",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Total",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd PSH Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Packet Length Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Packet Length Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Packet Length Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Packet Length Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Packets/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd URG Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "CWE Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Destination Port",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Down/Up Ratio",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ECE Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "FIN Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Bytes/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Duration",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Packets/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Avg Bulk Rate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Avg Bytes/Bulk",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Avg Packets/Bulk",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Header Length",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Header Length.1",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Total",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd PSH Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Packet Length Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Packet Length Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Packet Length Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Packet Length Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Packets/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd URG Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Init_Win_bytes_backward",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Init_Win_bytes_forward",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Max Packet Length",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Min Packet Length",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "PSH Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Packet Length Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Packet Length Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Packet Length Variance",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "RST Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "SYN Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Bwd Bytes",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Bwd Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Fwd Bytes",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Fwd Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Total Backward Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Total Fwd Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Total Length of Bwd Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Total Length of Fwd Packets",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "URG Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "act_data_pkt_fwd",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "min_seg_size_forward",
+                    "types": [
+                        "double"
+                    ]
+                }
+            ],
+            "CATEGORICAL": [],
+            "TARGET": [
+                {
+                    "name": "Label",
+                    "types": [
+                        "string"
+                    ]
+                }
+            ],
+            "TIMESTAMP": [],
+            "IDENTIFIER": [],
+            "OTHER": []
+        }
+    },
+    "CICIDS2018": {
+        "files": 10,
+        "unique_columns": 84,
+        "schema_variants": 2,
+        "categories": {
+            "NUMERIC": [
+                {
+                    "name": "ACK Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Active Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Blk Rate Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Byts/b Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Header Len",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd IAT Tot",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd PSH Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkt Len Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkt Len Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkt Len Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkt Len Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkts/b Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Pkts/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd Seg Size Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Bwd URG Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "CWE Flag Count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Down/Up Ratio",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Dst Port",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ECE Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "FIN Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Byts/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Duration",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Flow Pkts/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Act Data Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Blk Rate Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Byts/b Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Header Len",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd IAT Tot",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd PSH Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkt Len Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkt Len Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkt Len Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkt Len Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkts/b Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Pkts/s",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Seg Size Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd Seg Size Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Fwd URG Flags",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Idle Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Init Bwd Win Byts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Init Fwd Win Byts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "PSH Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Len Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Len Mean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Len Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Len Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Len Var",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Pkt Size Avg",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Protocol",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "RST Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "SYN Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Src Port",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Bwd Byts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Bwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Fwd Byts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Subflow Fwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Tot Bwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Tot Fwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "TotLen Bwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "TotLen Fwd Pkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "URG Flag Cnt",
+                    "types": [
+                        "double"
+                    ]
+                }
+            ],
+            "CATEGORICAL": [],
+            "TARGET": [
+                {
+                    "name": "Label",
+                    "types": [
+                        "large_string"
+                    ]
+                }
+            ],
+            "TIMESTAMP": [
+                {
+                    "name": "Timestamp",
+                    "types": [
+                        "large_string"
+                    ]
+                }
+            ],
+            "IDENTIFIER": [
+                {
+                    "name": "Dst IP",
+                    "types": [
+                        "large_string"
+                    ]
+                },
+                {
+                    "name": "Flow ID",
+                    "types": [
+                        "large_string"
+                    ]
+                },
+                {
+                    "name": "Src IP",
+                    "types": [
+                        "large_string"
+                    ]
+                }
+            ],
+            "OTHER": []
+        }
+    },
+    "CICIoT2023": {
+        "files": 169,
+        "unique_columns": 47,
+        "schema_variants": 1,
+        "categories": {
+            "NUMERIC": [
+                {
+                    "name": "ARP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "AVG",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Covariance",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "DHCP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "DNS",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Drate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Duration",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "HTTP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "HTTPS",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Header_Length",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "IAT",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ICMP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "IPv",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "IRC",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "LLC",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Magnitue",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Max",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Min",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Protocol Type",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Radius",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Rate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "SMTP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "SSH",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Srate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Std",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "TCP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Telnet",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Tot size",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Tot sum",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "UDP",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Variance",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "Weight",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ack_count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ack_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "cwr_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ece_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "fin_count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "fin_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "flow_duration",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "psh_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "rst_count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "rst_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "syn_count",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "syn_flag_number",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "urg_count",
+                    "types": [
+                        "double"
+                    ]
+                }
+            ],
+            "CATEGORICAL": [],
+            "TARGET": [
+                {
+                    "name": "label",
+                    "types": [
+                        "large_string"
+                    ]
+                }
+            ],
+            "TIMESTAMP": [],
+            "IDENTIFIER": [],
+            "OTHER": []
+        }
+    },
+    "UNSW-NB15": {
+        "files": 2,
+        "unique_columns": 36,
+        "schema_variants": 1,
+        "categories": {
+            "NUMERIC": [
+                {
+                    "name": "ackdat",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ct_dst_sport_ltm",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ct_flw_http_mthd",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ct_ftp_cmd",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "ct_src_dport_ltm",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dbytes",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dinpkt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "djit",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dload",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dloss",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dmean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dpkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dtcpb",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dur",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "dwin",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "is_ftp_login",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "is_sm_ips_ports",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "rate",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "response_body_len",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "sbytes",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "sinpkt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "sjit",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "sload",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "sloss",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "smean",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "spkts",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "stcpb",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "swin",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "synack",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "tcprtt",
+                    "types": [
+                        "double"
+                    ]
+                },
+                {
+                    "name": "trans_depth",
+                    "types": [
+                        "double"
+                    ]
+                }
+            ],
+            "CATEGORICAL": [
+                {
+                    "name": "proto",
+                    "types": [
+                        "large_string"
+                    ]
+                },
+                {
+                    "name": "service",
+                    "types": [
+                        "large_string"
+                    ]
+                },
+                {
+                    "name": "state",
+                    "types": [
+                        "large_string"
+                    ]
+                }
+            ],
+            "TARGET": [
+                {
+                    "name": "attack_cat",
+                    "types": [
+                        "large_string"
+                    ]
+                },
+                {
+                    "name": "label",
+                    "types": [
+                        "int8"
+                    ]
+                }
+            ],
+            "TIMESTAMP": [],
+            "IDENTIFIER": [],
+            "OTHER": []
+        }
+    }
+}

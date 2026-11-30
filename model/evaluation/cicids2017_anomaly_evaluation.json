@@ -1,0 +1,448 @@
+{
+  "dataset": "cicids2017",
+  "evaluation_partition": "test",
+  "benign_label": "BENIGN",
+  "total_test_rows": 423351,
+  "threshold_source": "benign_validation_percentiles",
+  "thresholds": {
+    "p95": {
+      "threshold": 1.2326517820358247,
+      "total_rows": 423351,
+      "benign_rows": 339965,
+      "attack_rows": 83386,
+      "true_positive_attack": 23218,
+      "false_negative_attack": 60168,
+      "false_positive_benign": 16985,
+      "true_negative_benign": 322980,
+      "attack_detection_rate": 0.27844002590362893,
+      "false_positive_rate": 0.049961025399673495,
+      "precision": 0.5775190906151282,
+      "f1": 0.3757292315659161,
+      "specificity": 0.9500389746003265
+    },
+    "p99": {
+      "threshold": 8.488577966690052,
+      "total_rows": 423351,
+      "benign_rows": 339965,
+      "attack_rows": 83386,
+      "true_positive_attack": 362,
+      "false_negative_attack": 83024,
+      "false_positive_benign": 3378,
+      "true_negative_benign": 336587,
+      "attack_detection_rate": 0.004341256326001967,
+      "false_positive_rate": 0.009936316973806127,
+      "precision": 0.09679144385026738,
+      "f1": 0.008309804191630512,
+      "specificity": 0.9900636830261939
+    },
+    "p995": {
+      "threshold": 9.817128586769076,
+      "total_rows": 423351,
+      "benign_rows": 339965,
+      "attack_rows": 83386,
+      "true_positive_attack": 234,
+      "false_negative_attack": 83152,
+      "false_positive_benign": 1711,
+      "true_negative_benign": 338254,
+      "attack_detection_rate": 0.0028062264648741997,
+      "false_positive_rate": 0.0050328710308414105,
+      "precision": 0.12030848329048843,
+      "f1": 0.00548452496747958,
+      "specificity": 0.9949671289691586
+    },
+    "p999": {
+      "threshold": 21.40786164283768,
+      "total_rows": 423351,
+      "benign_rows": 339965,
+      "attack_rows": 83386,
+      "true_positive_attack": 48,
+      "false_negative_attack": 83338,
+      "false_positive_benign": 373,
+      "true_negative_benign": 339592,
+      "attack_detection_rate": 0.0005756361979229127,
+      "false_positive_rate": 0.0010971717676819673,
+      "precision": 0.11401425178147269,
+      "f1": 0.0011454890402949633,
+      "specificity": 0.998902828232318
+    }
+  },
+  "per_class_results": {
+    "p95": {
+      "BENIGN": {
+        "rows": 339965,
+        "predicted_anomaly": 16985,
+        "predicted_normal": 322980,
+        "detection_rate": 0.049961025399673495
+      },
+      "DDoS": {
+        "rows": 19172,
+        "predicted_anomaly": 4813,
+        "predicted_normal": 14359,
+        "detection_rate": 0.25104318798247444
+      },
+      "PortScan": {
+        "rows": 23728,
+        "predicted_anomaly": 135,
+        "predicted_normal": 23593,
+        "detection_rate": 0.0056894807821982465
+      },
+      "Bot": {
+        "rows": 273,
+        "predicted_anomaly": 8,
+        "predicted_normal": 265,
+        "detection_rate": 0.029304029304029304
+      },
+      "Infiltration": {
+        "rows": 5,
+        "predicted_anomaly": 2,
+        "predicted_normal": 3,
+        "detection_rate": 0.4
+      },
+      "Web Attack \ufffd Brute Force": {
+        "rows": 218,
+        "predicted_anomaly": 0,
+        "predicted_normal": 218,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd XSS": {
+        "rows": 95,
+        "predicted_anomaly": 0,
+        "predicted_normal": 95,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd Sql Injection": {
+        "rows": 5,
+        "predicted_anomaly": 0,
+        "predicted_normal": 5,
+        "detection_rate": 0.0
+      },
+      "FTP-Patator": {
+        "rows": 1172,
+        "predicted_anomaly": 12,
+        "predicted_normal": 1160,
+        "detection_rate": 0.010238907849829351
+      },
+      "SSH-Patator": {
+        "rows": 826,
+        "predicted_anomaly": 0,
+        "predicted_normal": 826,
+        "detection_rate": 0.0
+      },
+      "DoS slowloris": {
+        "rows": 855,
+        "predicted_anomaly": 481,
+        "predicted_normal": 374,
+        "detection_rate": 0.5625730994152047
+      },
+      "DoS Slowhttptest": {
+        "rows": 878,
+        "predicted_anomaly": 732,
+        "predicted_normal": 146,
+        "detection_rate": 0.8337129840546698
+      },
+      "DoS Hulk": {
+        "rows": 34589,
+        "predicted_anomaly": 16622,
+        "predicted_normal": 17967,
+        "detection_rate": 0.4805574026424586
+      },
+      "DoS GoldenEye": {
+        "rows": 1567,
+        "predicted_anomaly": 410,
+        "predicted_normal": 1157,
+        "detection_rate": 0.2616464582003829
+      },
+      "Heartbleed": {
+        "rows": 3,
+        "predicted_anomaly": 3,
+        "predicted_normal": 0,
+        "detection_rate": 1.0
+      }
+    },
+    "p99": {
+      "BENIGN": {
+        "rows": 339965,
+        "predicted_anomaly": 3378,
+        "predicted_normal": 336587,
+        "detection_rate": 0.009936316973806127
+      },
+      "DDoS": {
+        "rows": 19172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 19172,
+        "detection_rate": 0.0
+      },
+      "PortScan": {
+        "rows": 23728,
+        "predicted_anomaly": 60,
+        "predicted_normal": 23668,
+        "detection_rate": 0.0025286581254214432
+      },
+      "Bot": {
+        "rows": 273,
+        "predicted_anomaly": 7,
+        "predicted_normal": 266,
+        "detection_rate": 0.02564102564102564
+      },
+      "Infiltration": {
+        "rows": 5,
+        "predicted_anomaly": 1,
+        "predicted_normal": 4,
+        "detection_rate": 0.2
+      },
+      "Web Attack \ufffd Brute Force": {
+        "rows": 218,
+        "predicted_anomaly": 0,
+        "predicted_normal": 218,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd XSS": {
+        "rows": 95,
+        "predicted_anomaly": 0,
+        "predicted_normal": 95,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd Sql Injection": {
+        "rows": 5,
+        "predicted_anomaly": 0,
+        "predicted_normal": 5,
+        "detection_rate": 0.0
+      },
+      "FTP-Patator": {
+        "rows": 1172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 1172,
+        "detection_rate": 0.0
+      },
+      "SSH-Patator": {
+        "rows": 826,
+        "predicted_anomaly": 0,
+        "predicted_normal": 826,
+        "detection_rate": 0.0
+      },
+      "DoS slowloris": {
+        "rows": 855,
+        "predicted_anomaly": 142,
+        "predicted_normal": 713,
+        "detection_rate": 0.16608187134502925
+      },
+      "DoS Slowhttptest": {
+        "rows": 878,
+        "predicted_anomaly": 50,
+        "predicted_normal": 828,
+        "detection_rate": 0.05694760820045558
+      },
+      "DoS Hulk": {
+        "rows": 34589,
+        "predicted_anomaly": 3,
+        "predicted_normal": 34586,
+        "detection_rate": 8.673277631616989e-05
+      },
+      "DoS GoldenEye": {
+        "rows": 1567,
+        "predicted_anomaly": 99,
+        "predicted_normal": 1468,
+        "detection_rate": 0.0631780472239949
+      },
+      "Heartbleed": {
+        "rows": 3,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3,
+        "detection_rate": 0.0
+      }
+    },
+    "p995": {
+      "BENIGN": {
+        "rows": 339965,
+        "predicted_anomaly": 1711,
+        "predicted_normal": 338254,
+        "detection_rate": 0.0050328710308414105
+      },
+      "DDoS": {
+        "rows": 19172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 19172,
+        "detection_rate": 0.0
+      },
+      "PortScan": {
+        "rows": 23728,
+        "predicted_anomaly": 57,
+        "predicted_normal": 23671,
+        "detection_rate": 0.002402225219150371
+      },
+      "Bot": {
+        "rows": 273,
+        "predicted_anomaly": 7,
+        "predicted_normal": 266,
+        "detection_rate": 0.02564102564102564
+      },
+      "Infiltration": {
+        "rows": 5,
+        "predicted_anomaly": 1,
+        "predicted_normal": 4,
+        "detection_rate": 0.2
+      },
+      "Web Attack \ufffd Brute Force": {
+        "rows": 218,
+        "predicted_anomaly": 0,
+        "predicted_normal": 218,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd XSS": {
+        "rows": 95,
+        "predicted_anomaly": 0,
+        "predicted_normal": 95,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd Sql Injection": {
+        "rows": 5,
+        "predicted_anomaly": 0,
+        "predicted_normal": 5,
+        "detection_rate": 0.0
+      },
+      "FTP-Patator": {
+        "rows": 1172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 1172,
+        "detection_rate": 0.0
+      },
+      "SSH-Patator": {
+        "rows": 826,
+        "predicted_anomaly": 0,
+        "predicted_normal": 826,
+        "detection_rate": 0.0
+      },
+      "DoS slowloris": {
+        "rows": 855,
+        "predicted_anomaly": 32,
+        "predicted_normal": 823,
+        "detection_rate": 0.03742690058479532
+      },
+      "DoS Slowhttptest": {
+        "rows": 878,
+        "predicted_anomaly": 38,
+        "predicted_normal": 840,
+        "detection_rate": 0.04328018223234624
+      },
+      "DoS Hulk": {
+        "rows": 34589,
+        "predicted_anomaly": 2,
+        "predicted_normal": 34587,
+        "detection_rate": 5.7821850877446586e-05
+      },
+      "DoS GoldenEye": {
+        "rows": 1567,
+        "predicted_anomaly": 97,
+        "predicted_normal": 1470,
+        "detection_rate": 0.06190172303765156
+      },
+      "Heartbleed": {
+        "rows": 3,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3,
+        "detection_rate": 0.0
+      }
+    },
+    "p999": {
+      "BENIGN": {
+        "rows": 339965,
+        "predicted_anomaly": 373,
+        "predicted_normal": 339592,
+        "detection_rate": 0.0010971717676819673
+      },
+      "DDoS": {
+        "rows": 19172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 19172,
+        "detection_rate": 0.0
+      },
+      "PortScan": {
+        "rows": 23728,
+        "predicted_anomaly": 0,
+        "predicted_normal": 23728,
+        "detection_rate": 0.0
+      },
+      "Bot": {
+        "rows": 273,
+        "predicted_anomaly": 3,
+        "predicted_normal": 270,
+        "detection_rate": 0.01098901098901099
+      },
+      "Infiltration": {
+        "rows": 5,
+        "predicted_anomaly": 1,
+        "predicted_normal": 4,
+        "detection_rate": 0.2
+      },
+      "Web Attack \ufffd Brute Force": {
+        "rows": 218,
+        "predicted_anomaly": 0,
+        "predicted_normal": 218,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd XSS": {
+        "rows": 95,
+        "predicted_anomaly": 0,
+        "predicted_normal": 95,
+        "detection_rate": 0.0
+      },
+      "Web Attack \ufffd Sql Injection": {
+        "rows": 5,
+        "predicted_anomaly": 0,
+        "predicted_normal": 5,
+        "detection_rate": 0.0
+      },
+      "FTP-Patator": {
+        "rows": 1172,
+        "predicted_anomaly": 0,
+        "predicted_normal": 1172,
+        "detection_rate": 0.0
+      },
+      "SSH-Patator": {
+        "rows": 826,
+        "predicted_anomaly": 0,
+        "predicted_normal": 826,
+        "detection_rate": 0.0
+      },
+      "DoS slowloris": {
+        "rows": 855,
+        "predicted_anomaly": 0,
+        "predicted_normal": 855,
+        "detection_rate": 0.0
+      },
+      "DoS Slowhttptest": {
+        "rows": 878,
+        "predicted_anomaly": 21,
+        "predicted_normal": 857,
+        "detection_rate": 0.023917995444191344
+      },
+      "DoS Hulk": {
+        "rows": 34589,
+        "predicted_anomaly": 0,
+        "predicted_normal": 34589,
+        "detection_rate": 0.0
+      },
+      "DoS GoldenEye": {
+        "rows": 1567,
+        "predicted_anomaly": 23,
+        "predicted_normal": 1544,
+        "detection_rate": 0.014677728142948309
+      },
+      "Heartbleed": {
+        "rows": 3,
+        "predicted_anomaly": 0,
+        "predicted_normal": 3,
+        "detection_rate": 0.0
+      }
+    }
+  },
+  "methodology": {
+    "score": "mean_squared_reconstruction_error",
+    "decision_rule": "anomaly if reconstruction_error >= threshold",
+    "training_performed": false,
+    "threshold_selected_from_test": false,
+    "zero_day_claim": false,
+    "interpretation": "reconstruction-based anomaly-detection baseline"
+  },
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\NeuroShield_Dataset_Collector\\NeuroShield_Dataset_Collector\\model\\saved_models\\cicids2017\\best_model.pt"
+}

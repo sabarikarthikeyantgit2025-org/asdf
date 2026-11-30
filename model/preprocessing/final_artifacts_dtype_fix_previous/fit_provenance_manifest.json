@@ -1,0 +1,63 @@
+{
+  "project": "NeuroShield",
+  "stage": "5",
+  "preprocessing": "final",
+  "seed": 42,
+  "batch_size": 50000,
+  "statistics_sample_max_rows": 100000,
+  "statistics_sampling": {
+    "algorithm": "two-pass SHA-256 priority sampling",
+    "storage": "SQLite disk-backed B-tree external ordering of compact priority records",
+    "priority": "SHA-256 of UTF-8 __ns_row_id; unsigned big-endian byte order",
+    "tie_break": "ascending UTF-8 row identity bytes",
+    "selection_scope": "training partition only"
+  },
+  "training_enabled": false,
+  "training_authorized": false,
+  "model_training_performed": false,
+  "split_execution_authorized": false,
+  "source_data_read_only": true,
+  "row_id_strategy": "Existing split row IDs are retained. The preserved UNSW-NB15 test partition receives deterministic output-only IDs from its relative filename and zero-based row ordinal; its source Parquet is unchanged.",
+  "datasets": {
+    "cicids2017": {
+      "training_rows_scanned_for_sampling": 1982499,
+      "statistics_sample_rows": 100000,
+      "warnings": [],
+      "partitions": {
+        "train": 1982499,
+        "validation": 424893,
+        "test": 423351
+      }
+    },
+    "cicids2018": {
+      "training_rows_scanned_for_sampling": 11364030,
+      "statistics_sample_rows": 100000,
+      "warnings": [],
+      "partitions": {
+        "train": 11364030,
+        "validation": 2435148,
+        "test": 2433765
+      }
+    },
+    "ciciot2023": {
+      "training_rows_scanned_for_sampling": 32678711,
+      "statistics_sample_rows": 100000,
+      "warnings": [],
+      "partitions": {
+        "train": 32678711,
+        "validation": 7004987,
+        "test": 7002881
+      }
+    },
+    "unsw_nb15": {
+      "training_rows_scanned_for_sampling": 148816,
+      "statistics_sample_rows": 100000,
+      "warnings": [],
+      "partitions": {
+        "train": 148816,
+        "validation": 26525,
+        "test": 82332
+      }
+    }
+  }
+}
